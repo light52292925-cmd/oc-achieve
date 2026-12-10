@@ -23,6 +23,65 @@ body{background:#eeefed}
 .profile-box,.roster article:nth-child(2n),.clippings figure{background:var(--paper)}
 @media(max-width:680px){.paper{background-size:145% auto,192px 192px;background-position:center top,0 0}}
 @media print{.paper{background-image:none;background-color:white}}
+
+/* 04.2 — collage throughout the issue, not on the artwork. */
+:root{--clip-news:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20fill%3D%22%23e4dfd1%22%2F%3E%3Cg%20fill%3D%22%23847d6c%22%20opacity%3D%22.55%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2210%22%3E%3Ctext%20x%3D%2212%22%20y%3D%2217%22%3ELES%20ARCHIVES%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%2217%22%3ELes%20traces%20du%20pass%C3%A9%20demeurent.%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%2236%22%3EFragments%20de%20m%C3%A9moire%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%2236%22%3EDans%20le%20silence%20des%20archives%2C%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%2255%22%3ENotes%20recueillies%20en%20chemin.%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%2255%22%3Eune%20histoire%20se%20lit%20entre%20les%20lignes.%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%2274%22%3ELes%20traces%20du%20pass%C3%A9%20demeurent.%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%2274%22%3E%C3%89tudes%20de%20terrain%20%2F%20Sinnoh%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%2293%22%3EDans%20le%20silence%20des%20archives%2C%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%2293%22%3ELe%20papier%20garde%20ses%20empreintes.%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%22112%22%3Eune%20histoire%20se%20lit%20entre%20les%20lignes.%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%22112%22%3ECollection%20de%20documents%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%22131%22%3E%C3%89tudes%20de%20terrain%20%2F%20Sinnoh%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%22131%22%3EInventaire%20des%20choses%20perdues.%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%22150%22%3ELe%20papier%20garde%20ses%20empreintes.%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%22150%22%3ELES%20ARCHIVES%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%22169%22%3ECollection%20de%20documents%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%22169%22%3EFragments%20de%20m%C3%A9moire%3C%2Ftext%3E%3Ctext%20x%3D%2212%22%20y%3D%22188%22%3EInventaire%20des%20choses%20perdues.%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%22188%22%3ENotes%20recueillies%20en%20chemin.%3C%2Ftext%3E%3Cpath%20d%3D%22M12%2025H305M159%2010V208M12%20207H305%22%20fill%3D%22none%22%20stroke%3D%22%23847d6c%22%20stroke-width%3D%22.7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");--scrap:#e7e1d3;--tape:#d8c7a2a8;--rag:polygon(0 3%,8% 1%,16% 4%,24% 0,31% 3%,40% 1%,48% 4%,55% 0,64% 3%,73% 1%,83% 4%,91% 0,100% 3%,99% 20%,100% 40%,98% 57%,100% 77%,98% 100%,91% 97%,84% 100%,75% 97%,66% 99%,57% 96%,48% 100%,40% 97%,31% 100%,23% 97%,16% 100%,9% 97%,0 100%,1% 77%,0 62%,2% 43%,0 24%)}
+.section{position:relative;isolation:isolate}
+.section-head{position:relative;isolation:isolate;padding-top:8px}
+.section-head .num{position:relative;isolation:isolate;padding:7px 13px 8px 8px}
+.section-head .num::before{content:"";position:absolute;inset:-3px -6px -3px -7px;z-index:-1;background:#e8d8ba;clip-path:var(--rag);transform:rotate(-4deg)}
+#feature::before,#roster::before,#journal::before,#chronicle::before{content:"";position:absolute;z-index:-1;pointer-events:none;background:var(--clip-news) center/240px auto;clip-path:var(--rag);opacity:.16;width:190px;height:115px;right:0;top:14px;transform:rotate(7deg)}
+#roster::before{right:auto;left:12%;top:auto;bottom:9px;transform:rotate(-8deg)}
+#journal::before{width:260px;right:2%;top:12px;transform:rotate(-5deg)}
+#chronicle::before{right:5%;top:auto;bottom:6px;transform:rotate(8deg)}
+.profile-box{position:relative;isolation:isolate;background:#f3efe6;border:0;padding:23px 19px 20px;box-shadow:none;filter:drop-shadow(2px 3px 2px #292a2310);margin:12px 4px 0}
+.profile-box::before{content:"";position:absolute;inset:-7px -6px;z-index:-1;background:#e5e0d3;clip-path:var(--rag);transform:rotate(-1deg)}
+.profile-box::after{content:"";position:absolute;top:-12px;left:calc(50% - 39px);width:78px;height:22px;background:var(--tape);transform:rotate(-6deg);clip-path:polygon(3% 0,97% 4%,100% 18%,97% 36%,100% 52%,96% 76%,99% 100%,0 95%,3% 74%,0 50%,4% 25%);pointer-events:none}
+.profile-box h3{border-bottom:2px solid var(--green);padding-bottom:8px}
+.story .story-columns{position:relative}
+.more-fields details{padding:15px 12px 14px;position:relative;background:#f8f5ee;border-top:1px solid var(--rule);border-bottom:1px dashed #b9b4a6}
+.more-fields details:nth-child(3n+1){background:#f0ebdf}
+.roster{gap:12px;border:0}
+.roster article{position:relative;isolation:isolate;border:0!important;background:none!important;padding:20px 19px;min-height:150px;filter:drop-shadow(2px 3px 1px #252a2312)}
+.roster article::before{content:"";position:absolute;inset:0;z-index:-1;background:#eeebe1;clip-path:var(--rag)}
+.roster article:nth-child(2n)::before{background:#e5e2d4}
+.roster article:nth-child(3n+1)::after{content:"";position:absolute;width:45px;height:13px;right:11px;top:0;background:var(--tape);transform:rotate(9deg);pointer-events:none}
+.magazine{position:relative;isolation:isolate;padding-block:clamp(35px,5vw,72px)}
+.magazine::before,.magazine::after{content:"";position:absolute;left:0;right:0;height:14px;background:var(--sheet);pointer-events:none;clip-path:polygon(0 0,100% 0,100% 70%,95% 40%,91% 90%,86% 45%,80% 80%,74% 35%,68% 90%,62% 52%,56% 82%,51% 43%,46% 91%,39% 55%,33% 82%,26% 39%,19% 80%,12% 43%,6% 95%,0 55%)}
+.magazine::before{top:-1px}.magazine::after{bottom:-1px;transform:rotate(180deg)}
+.mag-spread{padding:8px 3px 10px}
+.mag-spread figure{position:relative;isolation:isolate;box-shadow:3px 6px 10px #101b1640;background:#f9f7f1;padding:13px 13px 0}
+.mag-spread figure::before{content:"";position:absolute;inset:-8px -7px 9px;z-index:-1;clip-path:var(--rag);background:#d9d2bd;transform:rotate(-2deg)}
+.mag-spread figure:nth-child(2)::before{background:var(--clip-news) center/260px auto;transform:rotate(3deg);inset:-9px -8px 10px}
+.mag-spread figure::after{content:"";position:absolute;top:-9px;left:calc(50% - 34px);width:68px;height:19px;transform:rotate(-5deg);background:#d9c9a7b8;pointer-events:none}
+.mag-spread figure:nth-child(2)::after{transform:rotate(7deg)}
+.mag-spread figure:nth-child(3)::after{left:auto;right:15px;transform:rotate(12deg)}
+.mag-spread figcaption{background:#f9f7f1}
+.clippings{gap:26px 22px;padding:9px 4px}
+.clippings figure{position:relative;isolation:isolate;background:#fbf9f3;border:1px solid #c5c2b5;box-shadow:2px 4px 8px #252a2310;padding:12px 12px 0}
+.clippings[data-layout=wall] figure:nth-child(5n+1)::before,.clippings[data-layout=wall] figure:nth-child(5n+3)::before{content:"";position:absolute;z-index:-1;inset:-8px -7px 10px;background:var(--clip-news) center/250px auto;clip-path:var(--rag);transform:rotate(-2deg);pointer-events:none}
+.clippings[data-layout=wall] figure:nth-child(5n+3)::before{transform:rotate(2deg);background-color:#e6decb}
+.clippings[data-layout=wall] figure:nth-child(3n+1)::after,.clippings[data-layout=wall] figure:nth-child(7n+2)::after{content:"";position:absolute;top:-9px;left:calc(50% - 34px);width:68px;height:19px;background:var(--tape);transform:rotate(-6deg);pointer-events:none}
+.clippings[data-layout=wall] figure:nth-child(7n+2)::after{left:auto;right:15px;transform:rotate(9deg)}
+.clippings figcaption{background:#fbf9f3}
+.clippings[data-layout=grid]{gap:13px;padding:0}
+.clippings[data-layout=grid] figure{padding:7px 7px 0;box-shadow:none}
+.journal{gap:20px 27px}
+.journal details{position:relative;isolation:isolate;padding:24px 19px 19px;border:0;filter:drop-shadow(1px 3px 2px #252a2310);background:none}
+.journal details::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(0deg,#f3efe5 0,#f3efe5 26px,#d2ccba55 26px,#f3efe5 27px);clip-path:var(--rag)}
+.journal details:nth-child(2n)::before{background:#eae5d8}
+.journal summary{background:#f3efe5;padding:4px 0}
+.journal details:nth-child(2n) summary{background:#eae5d8}
+.journal .bodytext{background:#f3efe5;padding:10px 3px}
+.journal details:nth-child(2n) .bodytext{background:#eae5d8}
+.chronicle{gap:25px;padding:9px 3px}
+.chronicle article{position:relative;isolation:isolate;padding:22px 17px 18px;border:0;filter:drop-shadow(2px 3px 2px #252a2311)}
+.chronicle article::before{content:"";position:absolute;inset:0;z-index:-1;background:#ece6d7;clip-path:var(--rag)}
+.chronicle article:nth-child(2n)::before{background:#e3e5d8}
+.chronicle article::after{content:"";position:absolute;width:52px;height:16px;top:-6px;right:17px;background:var(--tape);transform:rotate(8deg);pointer-events:none}
+.chronicle article>.mono{color:var(--red);font-weight:500;border-bottom:1px solid var(--red);padding-bottom:4px;display:inline-block}
+@media(max-width:680px){.section-head .num{padding:6px 9px}.section::before{max-width:100px;opacity:.1!important}.roster{gap:8px}.roster article{padding:16px 12px}.clippings{padding:7px 3px;gap:22px}.mag-spread{gap:25px}.mag-spread figure{margin:0!important}.journal,.chronicle{gap:16px}.profile-box{margin:12px 4px}.mag-spread figure::before,.clippings figure::before{inset:-5px -4px 7px!important}}
+@media print{.section::before,.profile-box::after,.magazine::before,.magazine::after,.mag-spread figure::after,.clippings figure::after,.chronicle article::after{display:none}.section-head .num::before,.profile-box::before,.roster article::before,.journal details::before,.chronicle article::before{background:white}.journal details,.roster article,.chronicle article{border:1px solid #aaa;filter:none}.clippings figure,.mag-spread figure{box-shadow:none}}
 </style></head><body>
 <header class="top"><div class="top-inner"><span class="mono">OC DESIGN LAB / EDITION 04</span><nav aria-label="頁面導覽"><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav><a href="./preview.html">其他設計 ↗</a><a href="./">正式檔案館 ↗</a></nav></div></header>
 <main class="paper"><div class="issue mono"><span>Vol. 01 / No. 001</span><span>Fictional publication · OC archive</span></div><header class="mast"><div class="mast-side">神奧地區<br>人物與田野文獻<br><span class="mono">SINNOH</span></div><div class="mast-title"><b>The Sinnoh Chronicle</b><span>神奧紀事報</span></div><div class="mast-side">週末人物特刊<br>圖像與故事專輯<br><span class="mono">WEEKEND EDITION</span></div></header><div class="edition"><strong>人物專題 / CHARACTER FEATURE</strong><div class="ticker"><a href="#feature">田野筆記</a><a href="#plates">圖像副刊</a><a href="#chronicle">歷史紀事</a></div></div><div id="view"></div><footer class="footer"><span>虛構刊物・設計實驗。內容取自 OC 檔案館，圖片原樣引用；本頁唯讀。</span><a href="./">返回正式檔案館 ↗</a></footer></main>

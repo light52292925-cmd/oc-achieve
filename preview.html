@@ -104,6 +104,13 @@
 /* OBJECT title refinement: preserve editorial hierarchy without oversized name. */
 [data-theme=gallery] .hero h1{letter-spacing:-.045em;line-height:1.2;margin:18px 0 4px}
 @media(max-width:700px){[data-theme=gallery] .hero h1{font-size:clamp(42px,9vw,64px);letter-spacing:-.035em;margin:12px 0 8px}}
+
+/* OBJECT 3.2: a compact museum label, not a billboard. */
+[data-theme=gallery] .hero-heading{padding:14px clamp(18px,3vw,42px) 18px;border-radius:48px 48px 0 0 / 16px 16px 0 0;column-gap:20px;align-items:center}
+[data-theme=gallery] .hero-heading .micro{text-align:left;letter-spacing:.16em;margin-bottom:6px}
+[data-theme=gallery] .hero h1{font-size:clamp(32px,3.5vw,48px);font-weight:700;letter-spacing:.015em;line-height:1.25;margin:0}
+[data-theme=gallery] .subtitle{font-size:clamp(14px,1.4vw,19px);font-weight:500;max-width:none;padding:0}
+@media(max-width:700px){[data-theme=gallery] .hero-heading{grid-template-columns:1fr;padding:14px 18px 16px;border-radius:30px 30px 0 0 / 12px 12px 0 0}[data-theme=gallery] .hero h1{font-size:36px;line-height:1.25;margin:2px 0 6px;text-align:left}[data-theme=gallery] .subtitle{text-align:left;font-size:15px}}
 </style></head><body>
 <div class="toolbar"><div class="read-progress" id="readingProgress" aria-hidden="true"></div><div class="shell bar"><span class="micro">Design lab / independent preview</span><div class="themes" aria-label="切換設計風格"><button data-choice="paper" aria-pressed="true">01 OFFSET／偏移</button><button data-choice="lab" aria-pressed="false">02 RIFT／裂隙</button><button data-choice="gallery" aria-pressed="false">03 OBJECT／藏品</button></div><a class="micro" href="./">返回正式網站 ↗</a></div></div>
 <main class="shell"><header class="mast"><a class="brand" href="#">OC / ARCHIVE</a><nav class="nav"><a href="#party">隊伍</a><a href="#profile">設定</a><a href="#art">設定圖</a><a href="#gallery">圖庫</a><a href="#journal">文章</a><a href="#timeline">時間線</a></nav></header>

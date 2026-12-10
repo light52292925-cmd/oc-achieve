@@ -765,8 +765,8 @@ function makeCipher12(){
  add(text,add(e("div","lab-inline"),input,labButton12("抄錄",check,"lab-check")),status,labHint12("外環 A 與內環 D 對齊，即位移 3；每個密文字母往前退三位。"));
  input.addEventListener("keydown",ev=>{if(ev.key==="Enter")check()});sync();return sec
 }
-function stoneDrawing12(s){
- const defs=s09("defs"),grad=s09("linearGradient",{id:"stoneTone12",x1:"0%",y1:"0%",x2:"100%",y2:"100%"});grad.append(s09("stop",{offset:"0%","stop-color":"#c8b99a"}),s09("stop",{offset:"49%","stop-color":"#a4987e"}),s09("stop",{offset:"100%","stop-color":"#d3c3a6"}));defs.append(grad);s.append(defs,s09("rect",{width:300,height:300,fill:"url(#stoneTone12)"}));
+function stoneDrawing12(s,id){
+ const defs=s09("defs"),grad=s09("linearGradient",{id:id,x1:"0%",y1:"0%",x2:"100%",y2:"100%"});grad.append(s09("stop",{offset:"0%","stop-color":"#c8b99a"}),s09("stop",{offset:"49%","stop-color":"#a4987e"}),s09("stop",{offset:"100%","stop-color":"#d3c3a6"}));defs.append(grad);s.append(defs,s09("rect",{width:300,height:300,fill:"url(#"+id+")"}));
  let seed=328;const rand=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
  for(let i=0;i<185;i++)s.append(s09("circle",{cx:rand()*300,cy:rand()*300,r:.3+rand()*1.4,fill:i%2?"#63583f":"#e7ddc5",opacity:.24+rand()*.16}));
  const g=s09("g",{fill:"none",stroke:"#66583f","stroke-width":"2.2","stroke-linejoin":"round","stroke-linecap":"round"});
@@ -782,7 +782,7 @@ function makeTablet12(){
  function sync(){
    grid.replaceChildren();lab12.tiles.forEach((tile,index)=>{
      const b=e("button","lab-tile");b.type="button";b.draggable=!lab12.done.tablet;b.disabled=lab12.done.tablet;b.dataset.selected=String(selected===index);b.setAttribute("aria-label","位置 "+(index+1)+" 的石板碎片 "+(tile+1));b.setAttribute("aria-pressed",String(selected===index));
-     const art=s09("svg",{viewBox:((tile%3)*100)+" "+(Math.floor(tile/3)*100)+" 100 100","aria-hidden":"true"});stoneDrawing12(art);b.append(art);
+     const art=s09("svg",{viewBox:((tile%3)*100)+" "+(Math.floor(tile/3)*100)+" 100 100","aria-hidden":"true"});stoneDrawing12(art,"stoneTone12-"+index);b.append(art);
      b.onclick=()=>{if(selected===null){selected=index;sync();grid.children[index]?.focus()}else if(selected===index){selected=null;sync();grid.children[index]?.focus()}else exchange(selected,index)};
      b.addEventListener("dragstart",ev=>{selected=index;ev.dataTransfer.setData("text/plain",String(index));ev.dataTransfer.effectAllowed="move"});
      b.addEventListener("dragover",ev=>{ev.preventDefault();ev.dataTransfer.dropEffect="move"});
@@ -821,13 +821,13 @@ function makeLight12(){
  words.append(s09("text",{x:285,y:188,"font-size":9},"FIELD CODE"),s09("text",{x:285,y:205,"font-size":17,"letter-spacing":2},"UMBRA"));s.append(words);
  const cover=s09("rect",{width:360,height:260,fill:"#dfcda6",opacity:1});s.append(cover);
  const daytext=s09("text",{x:180,y:133,"text-anchor":"middle",fill:"#7f6b4e","font-size":14,"font-family":"serif"},"日間・墨跡不可辨");s.append(daytext);vp.append(s);
- const sliders=e("div"),inputs=[];
- const sync=()=>{const night=document.documentElement.dataset.light==="night",ready=night&&lightMatch12(lab12.light);[spot,glow].forEach(n=>{n.setAttribute("cx",lab12.light[0]);n.setAttribute("cy",lab12.light[1])});cover.setAttribute("display",night?"none":"inline");daytext.setAttribute("display",night?"none":"inline");inputs.forEach((v,i)=>{v.value=String(lab12.light[i]);v.disabled=!night||lab12.done.light});record.disabled=!ready||lab12.done.light;if(lab12.done.light)labStatus12(status,"夜間墨跡 UMBRA 已歸檔。",true);else labStatus12(status,!night?"請先切換夜間研究室。":ready?"墨跡清楚可辨，可以抄錄。":"移動燭光，尋找紙面上的墨跡。")};
+ const sliders=e("div"),inputs=[];let pinned=false;
+ const sync=()=>{const night=document.documentElement.dataset.light==="night",ready=night&&lightMatch12(lab12.light);[spot,glow].forEach(n=>{n.setAttribute("cx",lab12.light[0]);n.setAttribute("cy",lab12.light[1])});cover.setAttribute("display",night?"none":"inline");daytext.setAttribute("display",night?"none":"inline");inputs.forEach((v,i)=>{v.value=String(lab12.light[i]);v.disabled=!night||lab12.done.light});record.disabled=!ready||lab12.done.light;if(lab12.done.light)labStatus12(status,"夜間墨跡 UMBRA 已歸檔。",true);else labStatus12(status,!night?"請先切換夜間研究室。":ready?"墨跡清楚可辨；點擊紙面固定光源後即可抄錄。":"移動燭光，尋找紙面上的墨跡。")};
  function move(x,y){if(document.documentElement.dataset.light!=="night"||lab12.done.light)return;lab12.light=[Math.round(Math.max(0,Math.min(360,x))),Math.round(Math.max(0,Math.min(260,y)))];saveLab12();sync()}
  const record=labButton12("抄錄墨跡",()=>{if(document.documentElement.dataset.light!=="night"||!lightMatch12(lab12.light)||lab12.done.light)return;completeLab12("light");sync()},"lab-check");
- ["左右","上下"].forEach((label,i)=>{const input=e("input"),row=e("label","lab-range"),out=e("span","","");input.type="range";input.min="0";input.max=i===0?"360":"260";input.step="1";input.setAttribute("aria-label","燭光"+label);inputs.push(input);input.oninput=()=>{const pos=[...lab12.light];pos[i]=Number(input.value);move(...pos)};add(row,e("span","",label),input,out);sliders.append(row)});
+ ["左右","上下"].forEach((label,i)=>{const input=e("input"),row=e("label","lab-range"),out=e("span","","");input.type="range";input.min="0";input.max=i===0?"360":"260";input.step="1";input.setAttribute("aria-label","燭光"+label);inputs.push(input);input.oninput=()=>{pinned=false;const pos=[...lab12.light];pos[i]=Number(input.value);move(...pos)};add(row,e("span","",label),input,out);sliders.append(row)});
  const point=ev=>{const rect=s.getBoundingClientRect();if(!rect.width||!rect.height)return;move((ev.clientX-rect.left)*360/rect.width,(ev.clientY-rect.top)*260/rect.height)};
- s.addEventListener("pointermove",ev=>{if(ev.pointerType==="mouse"||ev.buttons===1)point(ev)});s.addEventListener("pointerdown",point);
+ s.addEventListener("pointermove",ev=>{if(!pinned&&(ev.pointerType==="mouse"||ev.buttons===1))point(ev)});s.addEventListener("pointerdown",ev=>{point(ev);pinned=lightMatch12(lab12.light);if(pinned&&!lab12.done.light&&document.documentElement.dataset.light==="night")labStatus12(status,"光源已固定，可以抄錄。")});
  const observer=new MutationObserver(()=>{if(sec.isConnected)sync();else observer.disconnect()});observer.observe(document.documentElement,{attributes:true,attributeFilter:["data-light"]});
  add(object,vp,sliders);add(text,add(e("div","lab-inline"),record),status,labHint12("切換夜間模式，搜尋紙張右下方。手機可以點擊紙面，或直接調整兩個滑桿。"));sync();return sec
 }

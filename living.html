@@ -381,8 +381,19 @@ html[data-light=night] .collage-stage .flower-small.night-ready{opacity:.44}
 html[data-light=night] .section .flower-layer.night-ready,html[data-light=night] .magazine .flower-layer.night-ready{opacity:.54}
 html[data-light=night] #feature .flower-layer.night-ready{opacity:.34}
 @media(max-width:680px){html[data-light=night] .collage-stage .flower-layer.night-ready{opacity:.68}html[data-light=night] .section .flower-layer.night-ready,html[data-light=night] .magazine .flower-layer.night-ready{opacity:.36}}
+
+/* 10.2 — warm matte, restrained vellum show-through, and no pale outline. */
+html[data-light=night] .flower-layer.night-ready>.night-flower{filter:saturate(.93) brightness(.88)!important;mix-blend-mode:normal!important}
+html[data-light=night] .vellum-paper{background:#e1d1b1;color:#59432f}
+html[data-light=night] .vellum-paper .mono{color:#725d43}
+html[data-light=night] .vellum-lid{background:linear-gradient(115deg,#dfcfb5f7,#d6c2a0ed 60%,#dfd0b5f5),var(--grain8);color:#624d38;border-color:#b8a381}
+.vellum-stack[data-open=false] .vellum-paper>*{opacity:.13}
+.vellum-stack[data-open=false] .vellum-reclose{visibility:hidden}
+.vellum-stack[data-open=true] .vellum-paper>*{opacity:1}
+html[data-light=night] .engraving-foot button{color:#514331;border-color:#8e795a}
+html[data-light=night] .engraving-note{color:#514331}
 </style></head><body>
-<header class="top"><div class="top-inner"><span class="mono">OC / ARCHIVE · LIVING 10.1</span><nav aria-label="頁面導覽"><a href="#desk">封面</a><a href="#memories">夾頁</a><a href="#issues">刊物</a><a href="#letters">信件</a><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false">動態：開啟</button><button id="lampToggle" class="lamp-switch" type="button" aria-pressed="false"><span class="lamp-dot" aria-hidden="true"></span><span id="lampLabel">夜間研究室</span></button><a href="./memories.html">往事 09 ↗</a><a href="./">正式檔案館 ↗</a></nav></div></header>
+<header class="top"><div class="top-inner"><span class="mono">OC / ARCHIVE · LIVING 10.2</span><nav aria-label="頁面導覽"><a href="#desk">封面</a><a href="#memories">夾頁</a><a href="#issues">刊物</a><a href="#letters">信件</a><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false">動態：開啟</button><button id="lampToggle" class="lamp-switch" type="button" aria-pressed="false"><span class="lamp-dot" aria-hidden="true"></span><span id="lampLabel">夜間研究室</span></button><a href="./memories.html">往事 09 ↗</a><a href="./">正式檔案館 ↗</a></nav></div></header>
 <div id="livingVeil" aria-hidden="true"></div><main class="paper"><div class="issue mono"><span>Vol. 01 / No. 001</span><span>Fictional publication · OC archive</span></div><header class="mast"><div class="mast-side">神奧地區<br>人物與田野文獻<br><span class="mono">SINNOH</span></div><div class="mast-title"><b>The Sinnoh Chronicle</b><span>神奧紀事報</span></div><div class="mast-side">週末人物特刊<br>圖像與故事專輯<br><span class="mono">WEEKEND EDITION</span></div></header><div class="edition"><strong>人物專題 / CHARACTER FEATURE</strong><div class="ticker"><a href="#feature">田野筆記</a><a href="#plates">圖像副刊</a><a href="#chronicle">歷史紀事</a></div></div><div id="view"></div><div class="asset-credit">裝飾素材：<a href="https://commons.wikimedia.org/wiki/File:Herbarium_specimen.jpg" target="_blank" rel="noopener">Herbarium specimen — GeorgieMcD（CC0）</a>；<a href="https://commons.wikimedia.org/wiki/File:Lettre_de_Jos%C3%A9phine_%C3%A0_Napol%C3%A9on._Page_1_-_Archives_Nationales_-_AE-I-11-12-6-4.jpg" target="_blank" rel="noopener">1809 年手稿 — Archives nationales（公有領域）</a>。皆為裝飾資料，非 OC 設定。<br>乾燥花攝影：kokokara — <a href="https://www.pexels.com/photo/dried-flowers-on-a-white-surface-6455885/" target="_blank" rel="noopener">乾燥花與光影</a>、<a href="https://www.pexels.com/photo/brown-and-white-dried-flowers-on-a-flat-surface-6455888/" target="_blank" rel="noopener">棕白花枝</a>；Allie — <a href="https://www.pexels.com/photo/leaves-and-dried-flowers-15093258/" target="_blank" rel="noopener">壓花與葉片</a>（<a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>）。照片為裝飾用途，僅調整顯示構圖與邊緣融合。</div><footer class="footer"><span>虛構刊物・設計實驗。內容取自 OC 檔案館，圖片原樣引用；本頁唯讀。</span><a href="./">返回正式檔案館 ↗</a></footer></main>
 <dialog id="letterDialog" class="letter-dialog" aria-labelledby="letterTitle"><div class="dialogbar"><span class="mono">ARCHIVE / PRIVATE CORRESPONDENCE</span><button id="closeLetter" type="button">收起文件 ×</button></div><article class="letter-sheet"><div class="letter-meta"><span id="letterCode"></span><span>EXPERIMENTAL FICTION</span></div><h2 id="letterTitle"></h2><div id="letterBody" class="letter-body"></div><footer id="letterSignature"></footer><p class="letter-disclaimer">衍生創作示意，並非原始角色設定，不代表既定劇情。</p></article></dialog><dialog id="lightbox"><div class="dialogbar"><span id="count" class="mono"></span><a id="original" target="_blank" rel="noopener">開啟原圖 ↗</a><div><button id="prev" aria-label="上一張">←</button> <button id="next" aria-label="下一張">→</button> <button id="close">關閉 ×</button></div></div><img id="full" alt="原始作品"></dialog>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
@@ -443,16 +454,25 @@ function flowerCutout(src){
          p[i+3]=Math.round(p[i+3]*(1-remove));
        }
        ctx.putImageData(data,0,0);const day=canvas.toDataURL("image/png");
-       // Night version: remove neutral grey as well as white. Retain the warm chromatic
-       // material of stems and petals, while excluding the neutral photo backdrop.
+       // Night matte: stricter warm-color extraction plus actual edge-color decontamination.
+       // Neutral pixels disappear; remaining pixels cannot retain a pale photographic fringe.
        const smooth=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)};
+       const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+       const original=new Uint8ClampedArray(p);
        for(let i=0;i<p.length;i+=4){
-         const r=p[i],g=p[i+1],b=p[i+2],lo=Math.min(r,g,b),hi=Math.max(r,g,b);
+         const r=original[i],g=original[i+1],b=original[i+2],lo=Math.min(r,g,b),hi=Math.max(r,g,b);
          const chroma=hi-lo,warm=r-b;
-         const colorMatte=smooth(9,31,chroma)*smooth(5,24,warm);
-         const brightNeutral=1-smooth(187,250,lo)*(1-smooth(18,45,chroma));
-         const a=p[i+3]/255*colorMatte*brightNeutral;
-         p[i+3]=Math.round(255*a);
+         const matte=smooth(13,38,chroma)*smooth(10,34,warm);
+         const pale=smooth(168,232,lo)*(1-smooth(31,65,chroma));
+         const alpha=original[i+3]/255*matte*(1-pale);
+         if(alpha<.055){p[i]=p[i+1]=p[i+2]=p[i+3]=0;continue}
+         // Remove the neutral light contribution, not just its alpha.
+         const spill=Math.min(lo*.52,Math.max(0,lo-105)*.72+(1-matte)*28);
+         let rr=r-spill,gg=g-spill,bb=b-spill;
+         const peak=Math.max(rr,gg,bb),lim=185+Math.min(35,chroma*.36);
+         const gain=Math.min(1,lim/Math.max(peak,1));
+         p[i]=clamp(rr*gain,0,255);p[i+1]=clamp(gg*gain,0,255);p[i+2]=clamp(bb*gain,0,255);
+         p[i+3]=Math.round(255*alpha);
        }
        ctx.putImageData(data,0,0);resolve({day,night:canvas.toDataURL("image/png")});
      }catch(_){resolve(null)}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>The Lost Dossier｜封存卷宗 S-09・19.1</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>The Lost Dossier｜封存卷宗 S-09・19.2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Klee+One:wght@400;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap">
 <style>
 :root{--paper:#eee8d9;--sheet:#f8f4e9;--ink:#252a23;--mut:#67695d;--rule:#a8aa96;--red:#9d3b31;--green:#263f34;--pale:#dfe1d1;--mono:"DM Mono",monospace;--serif:"Noto Serif TC","Songti TC",serif;--sans:"Noto Sans TC",sans-serif;--cond:"Barlow Condensed","Arial Narrow",sans-serif}
@@ -854,8 +854,25 @@ html[data-light] .puzzle-plate[data-restored=true] .engraving-top>span:nth-child
 .s09-paper p{font:15px/2.05 var(--serif);color:#332d25;margin:0 0 15px;overflow-wrap:anywhere}
 .s09-annotation{margin-top:32px;padding:clamp(16px,3vw,32px);background:#dfd4b7;background-image:repeating-linear-gradient(0deg,transparent 0 30px,#8a765423 30px 31px);border-left:3px solid #72443a;box-shadow:2px 3px 5px #493a2520}.s09-annotation p{font-family:"Kaiti TC","STKaiti","KaiTi",serif;color:#624335}.s09-annotation p:last-child{font-size:18px;margin-top:26px;margin-bottom:3px}.s09-credit{margin-top:28px;font:11px/1.7 var(--serif);color:#75664d;border-top:1px solid #b5a587;padding-top:12px}
 @media(max-width:680px){.s09-gate{grid-template-columns:1fr;gap:12px;padding:21px}.s09-wax{width:54px;height:54px;font-size:15px}.s09-paper{padding:20px 16px}.s09-paper p{font-size:14px}.s09-facts div{grid-template-columns:60px 1fr;font-size:12px}.s09-annotation{padding:15px}.s09-return{margin-left:0}}
+
+/* 19.2 / soft practical lighting: feathered ink, paper fibres, reflected glass */
+html[data-light] #light12 .lab-object{background-color:#d3c7ad;border-color:#9e8f71}
+html[data-light] #light12 .lab-lantern.noct20{border:3px double #9b865d;border-radius:4px;box-shadow:inset 0 0 14px #101710,0 3px 0 #65563d,0 12px 22px #2b231b44}
+html[data-light] #light12 .noct20[data-pinned=true]{outline:none;border-color:#a28b59}
+.noct20[data-night=true] svg{cursor:grab}
+.noct20[data-night=true] svg:active{cursor:grabbing}
+.noct20[data-night=false] svg{cursor:default}
+.noct20 .noct20-words{transition:opacity .16s ease}
+.noct20 .noct20-glow,.noct20 .noct20-halo{animation:noct20-breathe 3.8s ease-in-out infinite alternate;pointer-events:none}
+@keyframes noct20-breathe{0%,100%{opacity:.96}30%{opacity:.88}68%{opacity:1}}
+.noct20[data-clear=true] .noct20-glow,.noct20[data-pinned=true] .noct20-halo{animation:none}
+.noct20[data-clear=true]~.noct18-tools .noct18-readout{color:#45593b;border-bottom:1px solid #889473}
+html[data-light] #light12 .noct18-tools{padding:14px 0 9px;gap:8px}
+html[data-light] #light12 .noct18-tools .lab-btn{border-radius:1px;min-height:42px}
+html[data-motion=static] .noct20-glow,html[data-motion=static] .noct20-halo{animation:none}
+@media(prefers-reduced-motion:reduce){.noct20-glow,.noct20-halo{animation:none!important}.noct20-words{transition:none!important}}
 </style></head><body>
-<header class="top"><div class="top-inner"><span class="mono">OC / ARCHIVE · LOST DOSSIER 19.1</span><nav class="archive-nav121" aria-label="頁面導覽"><a href="#desk">封面</a><a href="#cabinet">遺物櫃</a><a href="#case072">S-09</a><a href="#memories">夾頁</a><a href="#laboratory">研究室</a><a href="#sealed">收藏冊</a><a href="#dossier">卷宗</a><a href="#issues">刊物</a><a href="#letters">信件</a><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav class="archive-controls121" aria-label="顯示與版本"><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false">動態：開啟</button><button id="lampToggle" class="lamp-switch" type="button" aria-pressed="false"><span class="lamp-dot" aria-hidden="true"></span><span id="lampLabel">夜間研究室</span></button><button id="botanicalOpen153" class="botanical-open153" type="button">匯入植物素材</button><input id="botanicalInput153" type="file" accept=".json,application/json" hidden><a href="./dossier-kombu.html">15.2</a><a href="./">正式檔案館</a></nav></div></header>
+<header class="top"><div class="top-inner"><span class="mono">OC / ARCHIVE · LOST DOSSIER 19.2</span><nav class="archive-nav121" aria-label="頁面導覽"><a href="#desk">封面</a><a href="#cabinet">遺物櫃</a><a href="#case072">S-09</a><a href="#memories">夾頁</a><a href="#laboratory">研究室</a><a href="#sealed">收藏冊</a><a href="#dossier">卷宗</a><a href="#issues">刊物</a><a href="#letters">信件</a><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav class="archive-controls121" aria-label="顯示與版本"><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false">動態：開啟</button><button id="lampToggle" class="lamp-switch" type="button" aria-pressed="false"><span class="lamp-dot" aria-hidden="true"></span><span id="lampLabel">夜間研究室</span></button><button id="botanicalOpen153" class="botanical-open153" type="button">匯入植物素材</button><input id="botanicalInput153" type="file" accept=".json,application/json" hidden><a href="./dossier-kombu.html">15.2</a><a href="./">正式檔案館</a></nav></div></header>
 <div id="livingVeil" aria-hidden="true"></div><main class="paper"><div class="issue mono"><span>Vol. 01 / No. 001</span><span>Fictional publication · OC archive</span></div><header class="mast"><div class="mast-side">神奧地區<br>人物與田野文獻<br><span class="mono">SINNOH</span></div><div class="mast-title"><b>The Sinnoh Chronicle</b><span>神奧紀事報</span></div><div class="mast-side">週末人物特刊<br>圖像與故事專輯<br><span class="mono">WEEKEND EDITION</span></div></header><div class="edition"><strong>人物專題 / CHARACTER FEATURE</strong><div class="ticker"><a href="#feature">田野筆記</a><a href="#plates">圖像副刊</a><a href="#chronicle">歷史紀事</a></div></div><p id="botanicalStatus153" class="botanical-status153" role="status" hidden></p><div id="view"></div><div class="asset-credit">裝飾素材：<a href="https://commons.wikimedia.org/wiki/File:Herbarium_specimen.jpg" target="_blank" rel="noopener">Herbarium specimen — GeorgieMcD（CC0）</a>；<a href="https://commons.wikimedia.org/wiki/File:Lettre_de_Jos%C3%A9phine_%C3%A0_Napol%C3%A9on._Page_1_-_Archives_Nationales_-_AE-I-11-12-6-4.jpg" target="_blank" rel="noopener">1809 年手稿 — Archives nationales（公有領域）</a>。皆為裝飾資料，非 OC 設定。<br>乾燥花攝影：kokokara — <a href="https://www.pexels.com/photo/dried-flowers-on-a-white-surface-6455885/" target="_blank" rel="noopener">乾燥花與光影</a>、<a href="https://www.pexels.com/photo/brown-and-white-dried-flowers-on-a-flat-surface-6455888/" target="_blank" rel="noopener">棕白花枝</a>；Allie — <a href="https://www.pexels.com/photo/leaves-and-dried-flowers-15093258/" target="_blank" rel="noopener">壓花與葉片</a>（<a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>）。照片為裝飾用途，僅調整顯示構圖與邊緣融合。</div><footer class="footer"><span>虛構刊物・設計實驗。內容取自 OC 檔案館，圖片原樣引用；本頁唯讀。</span><a href="./">返回正式檔案館 ↗</a></footer></main>
 <dialog id="letterDialog" class="letter-dialog" aria-labelledby="letterTitle"><div class="dialogbar"><span class="mono">ARCHIVE / PRIVATE CORRESPONDENCE</span><button id="closeLetter" type="button">收起文件 ×</button></div><article class="letter-sheet"><div class="letter-meta"><span id="letterCode"></span><span>EXPERIMENTAL FICTION</span></div><h2 id="letterTitle"></h2><div id="letterBody" class="letter-body"></div><footer id="letterSignature"></footer><p class="letter-disclaimer">衍生創作示意，並非原始角色設定，不代表既定劇情。</p></article></dialog><dialog id="lightbox"><div class="dialogbar"><span id="count" class="mono"></span><a id="original" target="_blank" rel="noopener">開啟原圖 ↗</a><div><button id="prev" aria-label="上一張">←</button> <button id="next" aria-label="下一張">→</button> <button id="close">關閉 ×</button></div></div><img id="full" alt="原始作品"></dialog>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
@@ -1282,28 +1299,40 @@ function makeOverlay12(){
 
 function makeLight12(){
  const {sec,object,text,status}=labPart12("light12","V / NOCTURNE","燭光尋字","一頁褪色的田野手稿被留在黃銅燈具旁。日間無法辨識隱墨；入夜後，將燈具沿紙面移動，找到字跡，再抄錄入卷。");
- const vp=e("div","lab-lantern noct18"),s=s09("svg",{viewBox:"-18 -20 396 310",role:"img","aria-label":"黃銅燭光研究臺；入夜後拖動光源尋找隱墨"});
+ const vp=e("div","lab-lantern noct18 noct20"),s=s09("svg",{viewBox:"-18 -20 396 310",role:"img","aria-label":"黃銅燭光研究臺；入夜後拖動光源尋找隱墨"});
  const defs=s09("defs");
  function gradient(id,stops,radial=false){const g=s09(radial?"radialGradient":"linearGradient",{id,...(radial?{cx:"50%",cy:"50%",r:"50%"}:{x1:"0%",y1:"0%",x2:"100%",y2:"100%"})});stops.forEach(([o,c,opacity])=>g.append(s09("stop",{offset:o,"stop-color":c,...(opacity==null?{}:{"stop-opacity":opacity})})));defs.append(g)}
- gradient("noct18-bed",[["0%","#4a5140"],["100%","#171d16"]],true);
- gradient("noct18-paper",[["0%","#ebd9ab"],["40%","#e3cea1"],["100%","#ad956a"]]);
+ gradient("noct18-bed",[["0%","#51574b"],["54%","#313b32"],["100%","#171e19"]],true);
+ gradient("noct18-paper",[["0%","#e1d3b2"],["25%","#eee3c8"],["64%","#d9c8a3"],["100%","#ad9570"]]);
  gradient("noct18-brass",[["0%","#55442b"],["22%","#bca16b"],["47%","#e8d09a"],["70%","#967a48"],["100%","#524129"]]);
- gradient("noct18-light",[["0%","#fff1bf",1],["35%","#f4d69a",.98],["62%","#e2b76c",.58],["100%","#c6994f",0]],true);
- gradient("noct18-mask",[["0%","#000"],["38%","#080808"],["63%","#777"],["100%","#fff"]],true);
+ gradient("noct18-light",[["0%","#fff3ca",.54],["22%","#ffe2a3",.40],["48%","#e7b56c",.23],["77%","#c18b45",.075],["100%","#b27939",0]],true);
+ gradient("noct18-mask",[["0%","#040404"],["18%","#0c0c0c"],["37%","#323232"],["60%","#929292"],["82%","#dedede"],["100%","#fff"]],true);
+ gradient("noct20-ink",[["0%","#fff"],["22%","#fff"],["52%","#b9b9b9"],["74%","#414141"],["100%","#000"]],true);
+ gradient("noct20-halo",[["0%","#fff1bc",.8],["15%","#ffce7a",.42],["46%","#edaa54",.12],["100%","#d09146",0]],true);
+ gradient("noct20-glass",[["0%","#fff0be",.25],["18%","#7e6741",.18],["50%","#ffdc91",.06],["83%","#f3d69b",.23],["100%","#715d40",.42]]);
+ gradient("noct20-metal",[["0%","#443b2c"],["16%","#a9925f"],["31%","#f4dda7"],["48%","#ac8e55"],["64%","#665234"],["82%","#c9ae77"],["100%","#403725"]]);
+ gradient("noct20-wax",[["0%","#a68a58"],["30%","#f6e2b2"],["70%","#dfc18a"],["100%","#9a7d4b"]]);
+ gradient("noct20-vignette",[["0%","#352a20",0],["69%","#352a20",0],["100%","#342719",.22]],true);
  gradient("noct18-flame",[["0%","#fff9d6"],["60%","#f4cf78"],["100%","#ae6a2b"]],true);
  const shadow=s09("filter",{id:"noct18-shadow",x:"-35%",y:"-35%",width:"170%",height:"180%"});shadow.append(s09("feDropShadow",{dx:2,dy:3,stdDeviation:2.5,"flood-color":"#130f09","flood-opacity":.65}));defs.append(shadow);
- const clip=s09("clipPath",{id:"noct18-clip"}),spot=s09("circle",{r:48,cx:lab12.light[0],cy:lab12.light[1]});clip.append(spot);defs.append(clip);
- const mask=s09("mask",{id:"noct18-darkness",maskUnits:"userSpaceOnUse",x:-18,y:-20,width:396,height:310});mask.append(s09("rect",{x:-18,y:-20,width:396,height:310,fill:"#fff"}));const hole=s09("circle",{r:94,cx:lab12.light[0],cy:lab12.light[1],fill:"url(#noct18-mask)"});mask.append(hole);defs.append(mask);s.append(defs);
+ const inkMask=s09("mask",{id:"noct20-inkmask",maskUnits:"userSpaceOnUse",x:-18,y:-20,width:396,height:310,"mask-type":"luminance"});inkMask.append(s09("rect",{x:-18,y:-20,width:396,height:310,fill:"#000"}));const spot=s09("ellipse",{rx:72,ry:62,cx:lab12.light[0],cy:lab12.light[1],fill:"url(#noct20-ink)"});inkMask.append(spot);defs.append(inkMask);
+ const mask=s09("mask",{id:"noct18-darkness",maskUnits:"userSpaceOnUse",x:-18,y:-20,width:396,height:310});mask.append(s09("rect",{x:-18,y:-20,width:396,height:310,fill:"#fff"}));const hole=s09("ellipse",{rx:134,ry:114,cx:lab12.light[0],cy:lab12.light[1],fill:"url(#noct18-mask)"});mask.append(hole);defs.append(mask);s.append(defs);
  const rect=(x,y,w,h,attrs={})=>s09("rect",{x,y,width:w,height:h,...attrs});
  const path=(d,attrs={})=>s09("path",{d,fill:"none",...attrs});
  const label=(x,y,t,attrs={})=>s09("text",{x,y,fill:"#6e5438","font-family":"Georgia,serif","font-size":8,...attrs},t);
  s.append(rect(-16,-18,392,306,{rx:6,fill:"url(#noct18-bed)",stroke:"#9d895c","stroke-width":1.3}),rect(-10,-12,380,294,{rx:3,fill:"none",stroke:"#787757","stroke-width":.7}));
  for(let i=0;i<36;i++)s.append(path("M"+(i*10)+" -10v"+(i%5===0?6:3),{stroke:"#b2a17b","stroke-width":.5}));
  const manuscript=s09("g");
- manuscript.append(path("M8 6L80 9 161 5 239 8 350 5 347 62 352 130 347 194 351 253 281 250 210 254 135 251 8 255 12 179 8 113Z",{fill:"url(#noct18-paper)",stroke:"#9f8a60","stroke-width":1,filter:"url(#noct18-shadow)"}));
+ const paperShape="M8 6L80 9 161 5 239 8 350 5 347 62 352 130 347 194 351 253 281 250 210 254 135 251 8 255 12 179 8 113Z";
+ const pageClip=s09("clipPath",{id:"noct20-page"});pageClip.append(path(paperShape,{fill:"#fff"}));defs.append(pageClip);
+ manuscript.append(path(paperShape,{fill:"url(#noct18-paper)",stroke:"#9f8a60","stroke-width":.7,filter:"url(#noct18-shadow)"}));
+ manuscript.append(path(paperShape,{fill:"url(#noct20-vignette)"}));
  manuscript.append(rect(19,17,322,225,{fill:"none",stroke:"#9f855c","stroke-width":.65}),rect(23,21,314,217,{fill:"none",stroke:"#a98f64","stroke-width":.4}),label(30,35,"SINNOH / FIELD MANUSCRIPT",{ "letter-spacing":1.6,"font-size":8}),label(330,35,"FOLIO V",{"text-anchor":"end","font-size":7}),path("M29 42H331",{stroke:"#8e744d","stroke-width":.8}));
  let seed=512;const rand=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
- for(let i=0;i<380;i++)manuscript.append(s09("circle",{cx:14+rand()*332,cy:9+rand()*239,r:.2+rand()*1.1,fill:i%2?"#947955":"#fff1cc",opacity:.12+rand()*.15}));
+ const fibres=s09("g",{"clip-path":"url(#noct20-page)"});
+ for(let i=0;i<470;i++){const xx=8+rand()*344,yy=6+rand()*250;fibres.append(path("M"+xx.toFixed(2)+" "+yy.toFixed(2)+"l"+(rand()*4-2).toFixed(2)+" "+(rand()*1.4-.7).toFixed(2),{stroke:i%3?"#9b8058":"#fff4d6","stroke-width":.3+rand()*.35,opacity:.08+rand()*.13,"stroke-linecap":"round"}))}
+ manuscript.append(fibres);
+ manuscript.append(path("M8 6Q85 11 161 5T350 5M9 254Q151 248 210 254T351 253",{stroke:"#fbefcf","stroke-width":.7,opacity:.5}),path("M11 10L12 249M346 10L347 249",{stroke:"#81684b","stroke-width":.5,opacity:.3}));
  for(let i=0;i<8;i++){
   const y=62+i*17;manuscript.append(path("M30 "+(y+4)+"H329",{stroke:"#987b51","stroke-width":.4,opacity:.22}));
   let x=32;for(let j=0;j<10;j++){const w=5+rand()*16;if(x+w>211)break;const d="M"+x+" "+y+"q2 -6 4 0t4 -1q2 5 5 -2l"+Math.max(1,w-13)+" 1";manuscript.append(path(d,{stroke:"#796044","stroke-width":.65,opacity:.28+rand()*.18,"stroke-linecap":"round"}));x+=w+5}
@@ -1312,14 +1341,34 @@ function makeLight12(){
  [12,24,39].forEach(r=>diagram.append(s09("circle",{r})));diagram.append(path("M-46 0H46M0 -46V46M-29 -29L29 29M-29 29L29 -29"));for(let i=0;i<24;i++)diagram.append(path("M0 -39V-34",{transform:"rotate("+(i*15)+")"}));manuscript.append(diagram);
  manuscript.append(label(32,211,"ADNOTATIO / LUX ET UMBRA",{opacity:.57,"font-size":7}),label(32,230,"ARCHIVE COPY · EXPERIMENTAL RECORD",{opacity:.6,"font-size":6}),path("M254 251l23 -19 2 18Z",{fill:"#c3a879",stroke:"#947a51","stroke-width":.5}));
  s.append(manuscript);
- const day=s09("g");day.append(rect(225,168,108,50,{rx:1,fill:"#cab68b",opacity:.25,stroke:"#a18b64","stroke-dasharray":"2 3"}),label(279,187,"INK / FADED",{"text-anchor":"middle","font-size":8,opacity:.75}),label(279,199,"日間墨跡不可辨",{"text-anchor":"middle","font-size":8,opacity:.72}));s.append(day);
+ const day=s09("g");day.append(label(180,245,"FOLIO V · DAYLIGHT EXAMINATION",{"text-anchor":"middle","font-size":6.5,"letter-spacing":1,opacity:.62}));s.append(day);
  const night=s09("g",{class:"noct18-night"});
- const glow=s09("circle",{r:94,cx:lab12.light[0],cy:lab12.light[1],fill:"url(#noct18-light)",opacity:.55});night.append(glow);
- const words=s09("g",{"clip-path":"url(#noct18-clip)","font-family":"Georgia,serif","text-anchor":"middle",fill:"#4b281b"});words.append(label(285,183,"FIELD CODE",{"text-anchor":"middle",fill:"#5b3523","font-size":8,"letter-spacing":1}),label(285,205,"UMBRA",{"text-anchor":"middle",fill:"#482619","font-size":20,"letter-spacing":1.7,"font-weight":600}),path("M255 211H315",{stroke:"#834b32","stroke-width":.8}));night.append(words);
- night.append(rect(-18,-20,396,310,{fill:"#111711",opacity:.88,mask:"url(#noct18-darkness)"}));
- // The lamp is offset from its beam so the brass body never obscures the word being read.
- const lamp=s09("g",{class:"noct18-lamp",filter:"url(#noct18-shadow)"});
- lamp.append(s09("ellipse",{cx:0,cy:34,rx:22,ry:6,fill:"#12150e",opacity:.5}),s09("ellipse",{cx:0,cy:29,rx:17,ry:5,fill:"url(#noct18-brass)",stroke:"#5f4c2e","stroke-width":.8}),path("M-12 26L-9 7 9 7 12 26Z",{fill:"#e7c47e","fill-opacity":.34,stroke:"#9c804b","stroke-width":1.2}),rect(-4,13,8,15,{rx:1,fill:"#e4d5ad",stroke:"#9a8155","stroke-width":.5}),path("M0 14Q-7 8 0 -2Q7 8 0 14Z",{class:"noct18-flame",fill:"url(#noct18-flame)",stroke:"#bb8744","stroke-width":.3}),path("M-12 26L-9 7M12 26L9 7",{stroke:"#d0b47c","stroke-width":2}),path("M-14 7L-8 -1 8 -1 14 7Z",{fill:"url(#noct18-brass)",stroke:"#675334","stroke-width":.8}),s09("circle",{cy:-4,r:3.2,fill:"url(#noct18-brass)",stroke:"#705c38","stroke-width":.5}));night.append(lamp);s.append(night);
+ const pool=s09("g",{"clip-path":"url(#noct20-page)"});
+ const glow=s09("ellipse",{rx:131,ry:112,cx:lab12.light[0],cy:lab12.light[1],fill:"url(#noct18-light)",class:"noct20-glow"});pool.append(glow);night.append(pool);
+ const words=s09("g",{mask:"url(#noct20-inkmask)","font-family":"Georgia,serif","text-anchor":"middle",fill:"#4b281b",class:"noct20-words"});
+ words.append(label(285,181,"FIELD CODE",{"text-anchor":"middle",fill:"#775035","font-size":7.5,"letter-spacing":1.8}),label(285,205,"UMBRA",{"text-anchor":"middle",fill:"#533322","font-size":20,"letter-spacing":1.7,"font-style":"italic","font-weight":600}),path("M257 211Q285 213 313 210",{stroke:"#916844","stroke-width":.6,opacity:.8}));night.append(words);
+ // Luminance mask leaves soft ambient paper detail outside the warm light pool.
+ night.append(rect(-18,-20,396,310,{fill:"#16201d",opacity:.76,mask:"url(#noct18-darkness)"}));
+ // Fine secondary highlight surrounds the flame itself; the projected pool falls onto the manuscript.
+ const halo=s09("ellipse",{rx:46,ry:38,cx:0,cy:0,fill:"url(#noct20-halo)",class:"noct20-halo","pointer-events":"none"});night.append(halo);
+ const lamp=s09("g",{class:"noct18-lamp noct20-lamp","pointer-events":"none"});
+ lamp.append(
+ s09("ellipse",{cx:0,cy:31,rx:23,ry:7,fill:"#0d120e",opacity:.55}),
+ s09("ellipse",{cx:0,cy:26,rx:18,ry:5.5,fill:"url(#noct20-metal)",stroke:"#4d402b","stroke-width":.8}),
+ path("M-17 25Q-18 28 -14 30H14Q18 28 17 25",{fill:"url(#noct20-metal)",stroke:"#665232","stroke-width":.6}),
+ s09("ellipse",{cx:0,cy:24,rx:12,ry:3.7,fill:"#77613d",stroke:"#e7c992","stroke-width":.65}),
+ path("M-12 23Q-14 9 -9 -12L9 -12Q14 9 12 23Z",{fill:"url(#noct20-glass)",stroke:"#9b8458","stroke-width":.65}),
+ rect(-4,8,8,15,{rx:1.4,fill:"url(#noct20-wax)",stroke:"#a98b58","stroke-width":.45}),
+ path("M0 8V3",{stroke:"#50402b","stroke-width":.8,"stroke-linecap":"round"}),
+ path("M0 5C-7 -1 -4 -5 0 -12C1 -6 7 -1 0 5Z",{class:"noct18-flame",fill:"url(#noct18-flame)",stroke:"#ca9a50","stroke-width":.3}),
+ path("M0 2Q-2 -1 0 -6Q3 -1 0 2Z",{fill:"#fff2cb",opacity:.86}),
+ path("M-11 23Q-15 7 -9 -12M11 23Q15 7 9 -12",{stroke:"url(#noct20-metal)","stroke-width":1.9,"stroke-linecap":"round"}),
+ path("M-8 20Q-10 9 -6 -7M7 19Q9 8 6 -6",{stroke:"#ffedbf","stroke-width":.8,opacity:.56,"stroke-linecap":"round"}),
+ path("M-14 -12L-9 -18H9L14 -12Q0 -8 -14 -12Z",{fill:"url(#noct20-metal)",stroke:"#695537","stroke-width":.7}),
+ s09("ellipse",{cx:0,cy:-18,rx:8,ry:2.6,fill:"url(#noct20-metal)",stroke:"#715a37","stroke-width":.6}),
+ path("M-3 -20Q-7 -28 0 -30Q7 -28 3 -20",{stroke:"#bda16c","stroke-width":1.8,"stroke-linecap":"round"}),
+ path("M-12 -12L-7 -15M-12 27H10",{stroke:"#efdab0","stroke-width":.7,opacity:.7,"stroke-linecap":"round"})
+ );night.append(lamp);s.append(night);
  const plaque=s09("g");plaque.append(rect(111,264,138,16,{rx:2,fill:"url(#noct18-brass)",stroke:"#695638","stroke-width":.6}),label(180,275,"NOCTURNE  /  No. V",{"text-anchor":"middle","font-size":7.5,"letter-spacing":1.5,fill:"#3a3021"}));s.append(plaque);
  [[-5,-7],[365,-7],[-5,277],[365,277]].forEach(([x,y])=>{s.append(s09("circle",{cx:x,cy:y,r:3.4,fill:"url(#noct18-brass)",stroke:"#59462c","stroke-width":.6}),path("M"+(x-2)+" "+(y+1)+"l4 -2",{stroke:"#57472e","stroke-width":.75}))});vp.append(s);
  const tools=e("div","noct18-tools"),lampSwitch=labButton12("點亮夜間燈具",()=>{if(document.documentElement.dataset.light!=="night")setLamp09(true);else setLamp09(false);sync()});
@@ -1329,11 +1378,16 @@ function makeLight12(){
  const record=labButton12("抄錄墨跡",()=>{if(document.documentElement.dataset.light!=="night"||!lightMatch12(lab12.light)||lab12.done.light)return;completeLab12("light");pinned=true;sync()},"lab-check");
  function sync(){
   const isNight=document.documentElement.dataset.light==="night",ready=isNight&&lightMatch12(lab12.light),done=lab12.done.light,[x,y]=lab12.light;
-  [spot,hole,glow].forEach(n=>{n.setAttribute("cx",x);n.setAttribute("cy",y)});lamp.setAttribute("transform","translate("+Math.max(16,Math.min(344,x+(x>240?-63:63)))+" "+Math.max(17,Math.min(223,y+17))+")");
+  [spot,hole,glow].forEach(n=>{n.setAttribute("cx",x);n.setAttribute("cy",y)});
+  // The lamp rests just outside the reading area, with a matching warm halo at its flame.
+  const lx=Math.max(20,Math.min(340,x+(x>240?-62:62))),ly=Math.max(24,Math.min(231,y-26));
+  lamp.setAttribute("transform","translate("+lx+" "+ly+")");halo.setAttribute("cx",lx);halo.setAttribute("cy",ly-3);
+  const distance=Math.hypot(x-285,y-195),clarity=Math.max(0,Math.min(1,(92-distance)/65));
+  words.setAttribute("opacity",String(.16+.84*clarity));vp.dataset.clear=String(ready);
   night.setAttribute("display",isNight?"inline":"none");day.setAttribute("display",isNight?"none":"inline");vp.dataset.night=String(isNight);vp.dataset.pinned=String(isNight&&(pinned||done));record.disabled=!ready||done;record.textContent=done?"墨跡已歸檔":"抄錄墨跡";
   buttons.forEach(b=>b.disabled=!isNight||done);release.disabled=!isNight||done||!pinned;lampSwitch.textContent=isNight?"熄滅燈具":"點亮夜間燈具";lampSwitch.setAttribute("aria-pressed",String(isNight));
-  outputs.forEach((o,i)=>o.textContent=String(lab12.light[i]));readout.textContent=done?"ARCHIVED / 已歸檔":!isNight?"DAY / 未點燈":pinned?"光源已固定":"夜間觀測中";
-  labStatus12(status,done?"夜間墨跡已歸檔。":!isNight?"請點亮夜間燈具，再開始探索。":ready?"墨跡已清楚可辨，可以抄錄。":"拖動光源，仔細檢視手稿。",done);
+  outputs.forEach((o,i)=>o.textContent=String(lab12.light[i]));readout.textContent=done?"ARCHIVED / 已歸檔":!isNight?"DAY / 未點燈":pinned?"光源已固定":ready?"墨跡可辨":"夜間觀測中";
+  labStatus12(status,done?"夜間墨跡已歸檔。":!isNight?"點亮燈具，在暖光下檢視紙頁。":ready?"墨跡清晰，已可抄錄入卷。":"沿手稿緩慢移動光源，尋找褪色的墨跡。",done);
  }
  function move(x,y,save=true){if(document.documentElement.dataset.light!=="night"||lab12.done.light)return;lab12.light=[Math.round(Math.max(0,Math.min(360,x))),Math.round(Math.max(0,Math.min(260,y)))];if(save)saveLab12();sync()}
  ["水平 X","垂直 Y"].forEach((name,i)=>{const row=e("div","pal17-adjust"),minus=labButton12("−",()=>{pinned=false;const v=[...lab12.light];v[i]-=5;move(...v)}),plus=labButton12("+",()=>{pinned=false;const v=[...lab12.light];v[i]+=5;move(...v)}),out=e("output");minus.setAttribute("aria-label",name+"減少五單位");plus.setAttribute("aria-label",name+"增加五單位");buttons.push(minus,plus);outputs.push(out);add(row,e("span","",name),minus,out,plus);controls.append(row)});
@@ -1343,7 +1397,7 @@ function makeLight12(){
  s.addEventListener("pointerup",ev=>{if(active!==ev.pointerId)return;point(ev);active=null;pinned=lightMatch12(lab12.light);saveLab12();sync()});
  ["pointercancel","lostpointercapture"].forEach(k=>s.addEventListener(k,ev=>{if(active===ev.pointerId){active=null;saveLab12();sync()}}));
  const observer=new MutationObserver(()=>{if(sec.isConnected)sync();else observer.disconnect()});observer.observe(document.documentElement,{attributes:true,attributeFilter:["data-light"]});
- add(object,vp,tools,e("p","pal17-caption","按住紙面拖曳光源。放開後可抄錄或繼續調整。"),controls);
+ add(object,vp,tools,e("p","pal17-caption","拖曳紙面移動照明。墨跡清晰後可抄錄；亦可使用下方微調。"),controls);
  add(text,record,status,labHint12("入夜後，沿著手稿逐段檢視。也可以使用水平與垂直微調鍵。"));sync();return sec
 }
 function makeLaboratory12(){

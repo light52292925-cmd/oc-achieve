@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>The Lost Dossier｜封存卷宗 S-09・22</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>The Lost Dossier｜封存卷宗 S-09・23</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Klee+One:wght@400;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap">
 <style>
 :root{--paper:#eee8d9;--sheet:#f8f4e9;--ink:#252a23;--mut:#67695d;--rule:#a8aa96;--red:#9d3b31;--green:#263f34;--pale:#dfe1d1;--mono:"DM Mono",monospace;--serif:"Noto Serif TC","Songti TC",serif;--sans:"Noto Sans TC",sans-serif;--cond:"Barlow Condensed","Arial Narrow",sans-serif}
@@ -980,8 +980,31 @@ html[data-light] .roster article:nth-child(3n+1)::after{display:none!important}
 @media(max-width:680px){.washi22{width:calc(var(--washi-width,96px)*.72);height:calc(var(--washi-height,23px)*.8);top:-6px;opacity:.82}}
 @media print{.washi22{display:none!important}}
 
+
+/* XXIII / atlas, specimen optics, atmospheric distortion */
+.atlas23-layout,.spec23-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.atlas23-map{position:relative;isolation:isolate;border:1px solid #a08c61;box-shadow:0 4px 0 #877551,0 8px 18px #17201855;background:#d8c9a5;aspect-ratio:640/430}
+.atlas23-map svg,.spec23-stage svg,.dist23-stage svg{display:block;width:100%;height:auto}
+.atlas23-points{position:absolute;inset:0;pointer-events:none}
+.atlas23-pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:4px;border:0;background:none;padding:8px 3px;color:#433827;cursor:pointer;pointer-events:auto;white-space:nowrap}
+.atlas23-dot{width:10px;height:10px;border:1px solid #ead5af;border-radius:50%;background:#5f0e0b;box-shadow:0 0 0 2px #5f0e0b55}
+.atlas23-pinlabel{background:#e8dbc0df;padding:3px 5px;font:11px var(--serif);border:1px solid #9c8965}
+.atlas23-pin[aria-pressed=true] .atlas23-dot{box-shadow:0 0 0 5px #8f3f3266}.atlas23-pin[aria-pressed=true] .atlas23-pinlabel{background:#5f0e0b;color:#f5ebd5}
+.atlas23-detail,.spec23-panel{padding:clamp(15px,2.6vw,26px);background:#e5d9bd;color:#3c3428;border:1px solid #a69572;box-shadow:0 3px 0 #9d8b67;min-width:0}
+.atlas23-tag{font:10px var(--mono);letter-spacing:.1em;color:#725239}.atlas23-detail h3,.spec23-panel h3{font:600 22px/1.5 var(--serif);margin:8px 0;color:#394032}.atlas23-detail p,.spec23-panel p,.spec23-panel blockquote{font:14px/1.9 var(--serif);white-space:pre-wrap;color:#3f362a}.spec23-panel blockquote{font-size:12px;border-left:2px solid #9d6d55;padding-left:10px;margin-left:0;color:#684a38}.atlas23-link{display:inline-block;font:12px var(--serif);color:#5f0e0b;text-decoration:underline;text-underline-offset:3px;padding:7px 0}
+.atlas23-selector,.spec23-select{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.atlas23-choice,.spec23-select button{background:#d8c9a7;color:#443a2b;border:1px solid #a18a62;padding:8px 11px;font:12px var(--serif);min-height:40px;cursor:pointer}.atlas23-choice[aria-pressed=true],.spec23-select button[aria-pressed=true]{background:#5f0e0b;color:#f0e5d0;border-color:#b67e68}
+.atlas23-external{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 17px;background:#394032;color:#eee7d7;border:1px solid #898164}.atlas23-external .atlas23-tag{color:#d5c59e}.atlas23-external p{margin:0;font:12px var(--serif);color:#eee7d7}.atlas23-external .atlas23-link{color:#f2dcb5}
+.spec23-display{background:#252d23;padding:10px;border:1px solid #97815c;box-shadow:0 4px 0 #171c16}.spec23-stage{border:1px solid #8f7d57;aspect-ratio:480/340;overflow:hidden}.spec23-stage[data-zoom=true]{cursor:grab;touch-action:none}.spec23-stage[data-zoom=true]:active{cursor:grabbing}.spec23-stage:focus-visible{outline:2px solid #d9be83}.spec23-controls{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:12px 0 4px}.spec23-controls button{min-height:38px}.spec23-read,.spec23-counter{font:11px var(--mono);color:#eee5cf;padding:7px 4px}.spec23-counter{margin:4px 0}
+.dist23-stage{border:1px solid #a18a68;box-shadow:0 4px 0 #3b3931;background:#202630}.dist23-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:16px 0}.dist23-status{color:var(--ink);font:13px/1.7 var(--serif);margin:0}.dist23-controls button:disabled{opacity:.5;cursor:default}.dist23-panel{scroll-margin-top:150px;background:#252b34;color:#efe7dc;padding:20px;border:1px solid #a6907f}.dist23-panel h3,.dist23-panel p{color:#efe7dc}.dist23-panel[hidden],.dist23-exit[hidden]{display:none!important}.dist23-exit{position:fixed;right:12px;bottom:16px;z-index:1000;background:#5f0e0b;color:#fff0d7;border:1px solid #d2ae98;box-shadow:0 4px 15px #0008;padding:12px 18px;min-height:44px;font:13px var(--serif);cursor:pointer}
+html[data-distortion=on] body{background-color:#252831!important}html[data-distortion=on] .paper{background-color:#393842!important}html[data-distortion=on] .collage-stage{background-color:#292d36!important}html[data-distortion=on] .newspaper194 img{filter:saturate(.35) hue-rotate(18deg);opacity:.19}html[data-distortion=on] .washi22{filter:saturate(.42)}html[data-distortion=on] .collage-stage .celestial-slip{transform:rotate(165deg)}
+html[data-distortion=on] .dist23-float{animation:dist23-drift 4s ease-in-out infinite alternate;animation-delay:var(--delay,0s)}html[data-distortion=on] .dist23-falls{animation:dist23-flow 2s linear infinite}
+@keyframes dist23-drift{from{transform:translateY(-3px)}to{transform:translateY(8px)}}@keyframes dist23-flow{to{stroke-dashoffset:-36}}
+html[data-motion=static] .dist23-float,html[data-motion=static] .dist23-falls{animation:none!important}
+@media(prefers-reduced-motion:reduce){.dist23-float,.dist23-falls{animation:none!important}}
+@media(max-width:800px){.atlas23-layout,.spec23-layout{grid-template-columns:1fr}.atlas23-pinlabel{font-size:9px;padding:2px 3px}.atlas23-pin{padding:9px 2px}.atlas23-dot{width:8px;height:8px}.dist23-controls{gap:8px}.dist23-exit{bottom:12px;right:10px}}
+@media(max-width:420px){.atlas23-pinlabel{display:none}.atlas23-pin[aria-pressed=true] .atlas23-pinlabel{display:block}.atlas23-pin{min-width:32px;min-height:32px;justify-content:center}.spec23-controls{gap:4px}.spec23-controls .cab18-btn{font-size:11px;padding:7px}.dist23-status{flex-basis:100%}}
 </style></head><body>
-<header class="top"><div class="top-inner"><span class="mono">OC / ARCHIVE · LOST DOSSIER 22</span><nav class="archive-nav121" aria-label="頁面導覽"><a href="#desk">封面</a><a href="#cabinet">遺物櫃</a><a href="#case072">S-09</a><a href="#memories">夾頁</a><a href="#laboratory">研究室</a><a href="#sealed">收藏冊</a><a href="#dossier">卷宗</a><a href="#issues">刊物</a><a href="#letters">信件</a><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav class="archive-controls121" aria-label="顯示與版本"><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false">動態：開啟</button><button id="lampToggle" class="lamp-switch" type="button" aria-pressed="false"><span class="lamp-dot" aria-hidden="true"></span><span id="lampLabel">夜間研究室</span></button><button id="botanicalOpen153" class="botanical-open153" type="button">匯入植物素材</button><input id="botanicalInput153" type="file" accept=".json,application/json" hidden><a href="./dossier-kombu.html">15.2</a><a href="./">正式檔案館</a></nav></div></header>
+<header class="top"><div class="top-inner"><span class="mono">OC / ARCHIVE · LOST DOSSIER 23</span><nav class="archive-nav121" aria-label="頁面導覽"><a href="#desk">封面</a><a href="#cabinet">遺物櫃</a><a href="#case072">S-09</a><a href="#distortion">反轉</a><a href="#atlas">地圖</a><a href="#specimens">標本</a><a href="#memories">夾頁</a><a href="#laboratory">研究室</a><a href="#sealed">收藏冊</a><a href="#dossier">卷宗</a><a href="#issues">刊物</a><a href="#letters">信件</a><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav class="archive-controls121" aria-label="顯示與版本"><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false">動態：開啟</button><button id="lampToggle" class="lamp-switch" type="button" aria-pressed="false"><span class="lamp-dot" aria-hidden="true"></span><span id="lampLabel">夜間研究室</span></button><button id="botanicalOpen153" class="botanical-open153" type="button">匯入植物素材</button><input id="botanicalInput153" type="file" accept=".json,application/json" hidden><a href="./dossier-kombu.html">15.2</a><a href="./">正式檔案館</a></nav></div></header>
 <div id="livingVeil" aria-hidden="true"></div><main class="paper"><div class="issue mono"><span>Vol. 01 / No. 001</span><span>Fictional publication · OC archive</span></div><header class="mast"><div class="mast-side">神奧地區<br>人物與田野文獻<br><span class="mono">SINNOH</span></div><div class="mast-title"><b>The Sinnoh Chronicle</b><span>神奧紀事報</span></div><div class="mast-side">週末人物特刊<br>圖像與故事專輯<br><span class="mono">WEEKEND EDITION</span></div></header><div class="edition"><strong>人物專題 / CHARACTER FEATURE</strong><div class="ticker"><a href="#feature">田野筆記</a><a href="#plates">圖像副刊</a><a href="#chronicle">歷史紀事</a></div></div><p id="botanicalStatus153" class="botanical-status153" role="status" hidden></p><div id="view"></div><div class="asset-credit">裝飾素材：<a href="https://commons.wikimedia.org/wiki/File:Herbarium_specimen.jpg" target="_blank" rel="noopener">Herbarium specimen — GeorgieMcD（CC0）</a>；<a href="https://commons.wikimedia.org/wiki/File:Lettre_de_Jos%C3%A9phine_%C3%A0_Napol%C3%A9on._Page_1_-_Archives_Nationales_-_AE-I-11-12-6-4.jpg" target="_blank" rel="noopener">1809 年手稿 — Archives nationales（公有領域）</a>。皆為裝飾資料，非 OC 設定。<br>乾燥花攝影：kokokara — <a href="https://www.pexels.com/photo/dried-flowers-on-a-white-surface-6455885/" target="_blank" rel="noopener">乾燥花與光影</a>、<a href="https://www.pexels.com/photo/brown-and-white-dried-flowers-on-a-flat-surface-6455888/" target="_blank" rel="noopener">棕白花枝</a>；Allie — <a href="https://www.pexels.com/photo/leaves-and-dried-flowers-15093258/" target="_blank" rel="noopener">壓花與葉片</a>（<a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>）。照片為裝飾用途，僅調整顯示構圖與邊緣融合。</div><footer class="footer"><span>虛構刊物・設計實驗。內容取自 OC 檔案館，圖片原樣引用；本頁唯讀。</span><a href="./">返回正式檔案館 ↗</a></footer></main>
 <dialog id="letterDialog" class="letter-dialog" aria-labelledby="letterTitle"><div class="dialogbar"><span class="mono">ARCHIVE / PRIVATE CORRESPONDENCE</span><button id="closeLetter" type="button">收起文件 ×</button></div><article class="letter-sheet"><div class="letter-meta"><span id="letterCode"></span><span>EXPERIMENTAL FICTION</span></div><h2 id="letterTitle"></h2><div id="letterBody" class="letter-body"></div><footer id="letterSignature"></footer><p class="letter-disclaimer">衍生創作示意，並非原始角色設定，不代表既定劇情。</p></article></dialog><dialog id="lightbox"><div class="dialogbar"><span id="count" class="mono"></span><a id="original" target="_blank" rel="noopener">開啟原圖 ↗</a><div><button id="prev" aria-label="上一張">←</button> <button id="next" aria-label="下一張">→</button> <button id="close">關閉 ×</button></div></div><img id="full" alt="原始作品"></dialog>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
@@ -1852,7 +1875,7 @@ function makeCabinet18(){
     options.append(controlRange("轉動結晶",-60,60,cab18.angle,v=>{cab18.angle=v;saveCab18();update()}));
     actions.append(btn("記錄結晶觀測",()=>record("crystal","已記錄：暗色結晶、金屬光澤與異常寂靜。"),"primary"),btn("取出田野羅盤",()=>show("compass")));
    }else actions.append(e("p","cab18-small","掀開絨布，檢視結晶的表面。"));
-   if(cab18.unwrapped){options.append(e("p","cab18-quiet","SILENT FIELD / 靜默觀察"));actions.append(link("#case072","關聯檔案 #S-09","cab18-link"));actions.append(add(e("div","cab18-small"),link("https://wiki.52poke.com/zh-hant/白金宝珠（道具）","原版白金寶珠外觀參考","cab18-link"),e("span","","｜#G-001 外觀為依設定繪製的暫定碎片。")));}
+   if(cab18.unwrapped){options.append(e("p","cab18-quiet","SILENT FIELD / 靜默觀察"));actions.append(link("#case072","關聯檔案 #S-09","cab18-link"),link("#distortion","反轉生態位 ↗","cab18-link"));actions.append(add(e("div","cab18-small"),link("https://wiki.52poke.com/zh-hant/白金宝珠（道具）","原版白金寶珠外觀參考","cab18-link"),e("span","","｜#G-001 外觀為依設定繪製的暫定碎片。")));}
   }else if(active==="compass"){
    const update=()=>setArt("compass",{back:cab18.back,proximity:cab18.proximity});
    update();options.append(btn(cab18.back?"翻回正面":"翻看錶殼背面",()=>{cab18.back=!cab18.back;saveCab18();draw();if(cab18.back)setNotice("背面刻著 G。")}));
@@ -1895,7 +1918,7 @@ function refreshS09(){
  const opened=ready&&readStore("kombu19-s09-open",false)===true;
  gate.dataset.ready=String(ready);seal.disabled=!ready;seal.textContent=opened?"收起封存稿":"拆閱私人封存稿";
  label.textContent=opened?"私人封存稿已展開":ready?"兩件關聯樣本已完成研究，可拆閱。":"請先完成寶珠碎片與田野羅盤的研究。";
- body.hidden=!opened;
+ body.hidden=!opened;if(opened)writeStore(DIST23_KEY,true);refreshDist23();
 }
 function makeS09(){
  const sec=section("case072","S09","失落的七十二小時","PRIVATE FILE / #S-09");
@@ -1979,7 +2002,89 @@ function washi22(root){
  root.querySelectorAll(".issue-cover").forEach((n,i)=>attach(n,patterns[(i+4)%6],"15%",72,19,i%2?5:-6));
 }
 
-function render(d){const c=d.chars.find(x=>x.id==="cgalenna");if(!c)return;const w=d.worlds.find(x=>x.id===c.worldId);const fields=c.fields||[],field=k=>fields.find(x=>x.label===k)?.value||"";const refs=c.refs||[],items=c.tabs.find(x=>x.type==="gallery")?.items||[],articles=c.tabs.find(x=>x.type==="articles")?.items||[];paths=[...new Set([c.avatar,...refs.map(r=>r.img),...items.map(r=>r.img)].map(safe).filter(Boolean))];const root=document.getElementById("view");stopMotion10();root.replaceChildren();add(root,makeDesk(c,refs),makeCabinet18(),makeS09(),makeMemories(),makeLaboratory12());refreshS09();
+
+/* XXIII / survey atlas, specimen optics and experimental distortion state */
+const DIST23_KEY="kombu23-distortion-access-v1",SPEC23_KEY="kombu23-specimen-inspections-v1";
+const spec23Seen=new Set((()=>{const v=readStore(SPEC23_KEY,[]);return Array.isArray(v)?v.filter(x=>["crystal","compass","keys","rubbing"].includes(x)):[]})());
+function distReady23(){return ["crystal","compass"].every(k=>cab18.studied.includes(k))&&readStore(DIST23_KEY,false)===true}
+function refreshDist23(){
+ document.querySelectorAll("[data-dist23-enter]").forEach(b=>{b.disabled=!distReady23();b.textContent=distReady23()?"接觸 #G-001・進入反轉世界":"反轉世界・尚未解封"});
+ const n=document.getElementById("dist23-status");if(n)n.textContent=distReady23()?"封存稿已拆閱，樣本可進行異常空間模擬。":"完成寶珠與羅盤研究，並拆閱 #S-09。";
+}
+let dist23=false;
+function setDist23(on){
+ if(on&&!distReady23())return;
+ dist23=!!on;document.documentElement.dataset.distortion=dist23?"on":"off";
+ const exit=document.getElementById("dist23-exit");if(exit)exit.hidden=!dist23;
+ const p=document.getElementById("dist23-panel");if(p)p.hidden=!dist23;
+ const b=document.getElementById("dist23-toggle");if(b)b.setAttribute("aria-pressed",String(dist23));
+ if(dist23&&p)p.scrollIntoView({block:"start",behavior:"auto"});
+}
+function makeDist23(){
+ const sec=section("distortion","X23","反轉生態位","DISTORTION / EXPERIMENTAL");
+ const stage=e("div","dist23-stage"),s=s09("svg",{viewBox:"0 0 720 310",role:"img","aria-label":"反轉世界示意：懸浮岩塊與倒流瀑布"});
+ const P=(d,a={})=>s09("path",{d,...a}),R=(x,y,w,hh,a={})=>s09("rect",{x,y,width:w,height:hh,...a}),C=(x,y,r,a={})=>s09("circle",{cx:x,cy:y,r,...a});
+ const defs=s09("defs"),g=s09("radialGradient",{id:"dist23-sky",cx:".62",cy:".42",r:".8"});[["0%","#4d454d"],["55%","#282c36"],["100%","#12171c"]].forEach(([o,c])=>g.append(s09("stop",{offset:o,"stop-color":c})));defs.append(g);s.append(defs,R(0,0,720,310,{fill:"url(#dist23-sky)"}));
+ const clouds=s09("g",{fill:"none",stroke:"#b4b1bc","stroke-width":".7",opacity:".24"});for(let i=0;i<9;i++)clouds.append(P("M-30 "+(45+i*29)+"Q160 "+(5+i*29)+" 360 "+(55+i*29)+"T760 "+(25+i*29)));s.append(clouds);
+ const rocks=[[95,86,1.1],[286,178,.83],[505,84,1.25],[612,224,.64],[376,40,.43],[65,244,.48]];
+ rocks.forEach(([x,y,z],i)=>{const r=s09("g",{transform:"translate("+x+" "+y+") scale("+z+")"}),float=s09("g",{class:"dist23-float"});float.style.setProperty("--delay",(-i*.7)+"s");float.append(P("M-73 -2L-41 -21 19 -24 74 -5 39 9 -29 12Z",{fill:"#797770",stroke:"#a7a196","stroke-width":".8"}),P("M-73 -2L-29 12 39 9 74 -5 35 50 -4 66 -48 38Z",{fill:"#333942",stroke:"#5e6269","stroke-width":".8"}),P("M-29 12L-4 66 9 27 39 9 35 50 -4 66",{fill:"#4b4d51"}),P("M-41 -21L-29 12M19 -24L39 9",{fill:"none",stroke:"#a6a395","stroke-width":".6",opacity:".6"}));r.append(float);s.append(r)});
+ const falls=s09("g",{class:"dist23-falls",fill:"none",stroke:"#a7bec8","stroke-linecap":"round"});[[-20,230,105],[514,85,-85]].forEach(([x,y,l])=>{for(let i=0;i<5;i++)falls.append(P("M"+(x+i*4)+" "+y+"q"+(i-2)*6+" "+(l/2)+" "+(i-2)*8+" "+l,{strokeWidth:1.2,opacity:.3+i*.09,"stroke-dasharray":"12 6"}))});s.append(falls);
+ s.append(C(351,151,48,{fill:"none",stroke:"#b69480","stroke-width":".8",opacity:".65","stroke-dasharray":"2 6"}),C(351,151,36,{fill:"none",stroke:"#b69480","stroke-width":".6",opacity:".4"}));
+ stage.append(s);
+ const b=e("button","cab18-btn primary","反轉世界・尚未解封");b.type="button";b.dataset.dist23Enter="true";b.id="dist23-toggle";b.disabled=true;b.onclick=()=>setDist23(true);
+ const status=e("p","dist23-status");status.id="dist23-status";
+ const panel=e("div","dist23-panel");panel.id="dist23-panel";panel.hidden=true;
+ const reset=e("button","cab18-btn","返回現實座標");reset.type="button";reset.onclick=()=>setDist23(false);
+ add(panel,e("span","cab18-kicker","FIELD STATE / GRAVITY ANOMALY"),e("h3","","反轉生態位・異常狀態"),e("p","","局部重力方向改變、空間折疊、環境趨於寂靜。此畫面依 #S-09 記錄製作，並非新增劇情。"),reset);
+ const exit=e("button","dist23-exit","返回現實世界 ×");exit.id="dist23-exit";exit.type="button";exit.hidden=true;exit.onclick=()=>setDist23(false);
+ add(sec,stage,add(e("div","dist23-controls"),b,status,link("#case072","查看封存稿","cab18-link")),panel,exit,e("p","cab18-disclaimer","異常模式只改變裝飾、光影及局部物件動畫，正文與操作仍可正常閱讀。"));return sec;
+}
+function makeAtlas23(w,c){
+ const sec=section("atlas","A23","神奧田野調查圖","FIELD ATLAS / SCHEMATIC"),layout=e("div","atlas23-layout"),map=e("div","atlas23-map"),detail=e("article","atlas23-detail");
+ const svg=s09("svg",{viewBox:"0 0 640 430",role:"img","aria-label":"神奧地區研究地點示意圖，非精確地理比例"});
+ const P=(d,a={})=>s09("path",{d,...a}),R=(x,y,ww,hh,a={})=>s09("rect",{x,y,width:ww,height:hh,...a}),T=(x,y,t,a={})=>s09("text",{x,y,fill:"#61543d","font-family":"Georgia,serif","font-size":9,...a},t);
+ svg.append(R(0,0,640,430,{fill:"#d8c9a5"}),R(10,10,620,410,{fill:"none",stroke:"#9e8c66","stroke-width":".8"}));
+ for(let i=1;i<12;i++)svg.append(P("M"+(i*50)+" 12V418",{stroke:"#9d906e","stroke-width":".5",opacity:".23"}));
+ for(let i=1;i<9;i++)svg.append(P("M12 "+(i*50)+"H628",{stroke:"#9d906e","stroke-width":".5",opacity:".23"}));
+ const outline="M108 335L64 276 81 213 120 174 102 129 156 84 224 68 253 36 331 49 376 31 427 60 470 61 502 102 549 121 576 182 541 209 558 264 513 309 479 366 407 377 357 351 308 399 250 375 202 393 149 361Z";
+ svg.append(P(outline,{fill:"#b1b79b",stroke:"#65725a","stroke-width":"1.4"}));
+ for(let i=0;i<7;i++)svg.append(P("M"+(118+i*7)+" "+(295+i*4)+"Q"+(148+i*8)+" 218 "+(172+i*7)+" 167T"+(250+i*4)+" 85",{fill:"none",stroke:"#707f61","stroke-width":".7",opacity:".5"}));
+ for(let i=0;i<8;i++)svg.append(P("M"+(270+i*5)+" 70Q"+(232+i*13)+" 137 "+(315+i*7)+" 209T"+(302+i*8)+" 350",{fill:"none",stroke:"#6c735c","stroke-width":".7",opacity:".52"}));
+ for(let i=0;i<10;i++){const x=297+(i%3)*22,y=82+i*23;svg.append(P("M"+(x-12)+" "+(y+12)+"l12 -20 13 20m-19 -7 6 -4 5 4",{fill:"none",stroke:"#59644e","stroke-width":".9"}))}
+ [[142,279,23,13],[377,91,21,12],[481,211,22,13]].forEach(([x,y,rx,ry])=>svg.append(s09("ellipse",{cx:x,cy:y,rx,ry,fill:"#9da8a1",stroke:"#6e817e","stroke-width":".9"})));
+ svg.append(T(22,26,"SINNOH / PRIVATE FIELD ATLAS",{"letter-spacing":1.5}),T(320,409,"SCHEMATIC / NOT TO SCALE",{"text-anchor":"middle","font-size":8,"letter-spacing":1.2}));
+ const compass=s09("g",{transform:"translate(582 48)",stroke:"#796342","stroke-width":".85",fill:"none"});compass.append(s09("circle",{r:21}),P("M0 -19L5 0 0 19 -5 0Z",{fill:"#a78b58"}),P("M-18 0H18"),T(0,-25,"N",{"text-anchor":"middle","font-size":8}));svg.append(compass);
+ map.append(svg);
+ const ev=(w?.events||[]).filter(x=>x.chars?.includes(c.id));
+ const sites=[
+ {id:"home",name:"家緣市",x:354,y:258,when:"家鄉城鎮",desc:(c.fields||[]).find(f=>f.label==="家鄉城鎮")?.value||"家緣市",href:"#feature",cta:"人物資料"},
+ {id:"tower",name:"迷失塔",x:387,y:294,when:ev.find(x=>x.id==="gal0000w")?.date||"童年",desc:ev.find(x=>x.id==="gal0000w")?.desc||"與獨劍鞘相遇。",href:"#chronicle",cta:"翻閱紀事"},
+ {id:"mount",name:"天冠山",x:304,y:165,when:ev.find(x=>x.id==="gal0000x")?.date||"16 歲",desc:ev.find(x=>x.id==="gal0000x")?.desc||"洞窟拓印石碑。",href:"#chronicle",cta:"翻閱紀事"},
+ {id:"cave",name:"歸途洞窟",x:482,y:228,when:"封存觀測 / #S-09",desc:"歸途洞窟第三石柱深層異常空間之實地觀測紀錄，完整內容收錄於封存稿。",href:"#case072",cta:"前往封存卷宗"},
+ {id:"library",name:"水脈圖書館",x:96,y:246,when:"關聯收藏物",desc:"水脈禁書區的黃銅鑰匙串，持有者為索蕾。此處為物件關聯索引，不表示已確認新的旅行事件。",href:"#cabinet",cta:"私人收藏櫃"}
+ ];
+ const points=e("div","atlas23-points"),selector=e("div","atlas23-selector"),controls=[];
+ function choose(o){controls.forEach(([b,k])=>b.setAttribute("aria-pressed",String(k===o.id)));detail.replaceChildren(e("span","atlas23-tag",o.when),e("h3","",o.name),e("p","",o.desc),link(o.href,o.cta+" ↗","atlas23-link"));}
+ sites.forEach(o=>{const b=e("button","atlas23-pin");b.type="button";b.style.left=(o.x/640*100)+"%";b.style.top=(o.y/430*100)+"%";b.setAttribute("aria-label",o.name);add(b,e("span","atlas23-dot"),e("span","atlas23-pinlabel",o.name));b.onclick=()=>choose(o);points.append(b);controls.push([b,o.id]);const k=e("button","atlas23-choice",o.name);k.type="button";k.onclick=()=>choose(o);selector.append(k);controls.push([k,o.id])});
+ map.append(points);choose(sites[0]);add(layout,map,detail);add(sec,layout,selector,add(e("div","atlas23-external"),e("span","atlas23-tag","OTHER REGION / GALAR"),e("strong","","伽勒爾・沙塵窪地"),e("p","","紅陶拓本的採集來源。"),link("#specimens","查看拓本標本","atlas23-link")),e("p","cab18-disclaimer","手繪地理示意與圖釘位置為網站設計，非官方精確地圖；未虛構調查路線與日期。"));return sec
+}
+function makeSpecimens23(){
+ const sec=section("specimens","X24","標本鑑定室","SPECIMEN OPTICS / 004"),layout=e("div","spec23-layout"),display=e("div","spec23-display"),panel=e("article","spec23-panel"),sel=e("div","spec23-select"),stage=e("div","spec23-stage"),read=e("div","spec23-read"),controls=e("div","spec23-controls"),counter=e("p","spec23-counter");
+ let current=objects18[0],zoom=1,cx=240,cy=170,art=null,drag=null,back=false;
+ function sync(){if(!art)return;const ww=480/zoom,hh=340/zoom;cx=Math.max(ww/2,Math.min(480-ww/2,cx));cy=Math.max(hh/2,Math.min(340-hh/2,cy));art.setAttribute("viewBox",[cx-ww/2,cy-hh/2,ww,hh].join(" "));read.textContent=zoom.toFixed(1)+"× / 光學檢視";stage.dataset.zoom=String(zoom>1);counter.textContent=spec23Seen.size+" / 4 已檢視";}
+ function draw(){art=objectArt18(current.id,{open:true,back,all:current.id==="keys"&&!back,key:2,proximity:cab18.proximity});stage.replaceChildren(art);sync()}
+ function select(o){current=o;zoom=1;cx=240;cy=170;back=false;sel.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.id===o.id)));panel.replaceChildren(e("span","atlas23-tag","OBJECT / "+o.no),e("h3","",o.title),e("p","",o.desc),e("blockquote","",o.note),e("p","spec23-origin","來源："+o.origin),link("#cabinet","返回原收藏物與研究操作 ↗","atlas23-link"));draw()}
+ function button(t,fn){const b=e("button","cab18-btn",t);b.type="button";b.onclick=fn;return b}
+ objects18.forEach(o=>{const b=button(o.title,()=>select(o));b.dataset.id=o.id;sel.append(b)});
+ add(controls,button("−",()=>{zoom=Math.max(1,zoom-.5);sync()}),read,button("＋",()=>{zoom=Math.min(3,zoom+.5);sync()}),button("復位",()=>{zoom=1;cx=240;cy=170;sync()}),button("切換觀察面",()=>{if(!["compass","keys"].includes(current.id)){back=false;zoom=1.5;cx=240;cy=170;sync();return}back=!back;draw()}),button("登錄檢視",()=>{spec23Seen.add(current.id);writeStore(SPEC23_KEY,[...spec23Seen]);sync()}));
+ stage.addEventListener("pointerdown",ev=>{if(zoom<=1||ev.button!==0)return;drag={id:ev.pointerId,x:ev.clientX,y:ev.clientY,cx,cy};stage.setPointerCapture?.(ev.pointerId);ev.preventDefault()});
+ stage.addEventListener("pointermove",ev=>{if(!drag||ev.pointerId!==drag.id)return;const r=stage.getBoundingClientRect();cx=drag.cx-(ev.clientX-drag.x)*480/(r.width*zoom);cy=drag.cy-(ev.clientY-drag.y)*340/(r.height*zoom);sync()});
+ ["pointerup","pointercancel","lostpointercapture"].forEach(k=>stage.addEventListener(k,ev=>{if(drag?.id===ev.pointerId)drag=null}));
+ stage.addEventListener("keydown",ev=>{if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(ev.key)||zoom<=1)return;ev.preventDefault();cx+=ev.key==="ArrowRight"?16:ev.key==="ArrowLeft"?-16:0;cy+=ev.key==="ArrowDown"?16:ev.key==="ArrowUp"?-16:0;sync()});stage.tabIndex=0;stage.setAttribute("aria-label","標本放大觀察區，放大後可拖曳或使用方向鍵移動");
+ add(display,stage,controls,counter);add(layout,display,panel);add(sec,sel,layout,e("p","cab18-disclaimer","沿用四件正式收藏物設定及原有暫定 SVG 圖案；放大後可拖曳觀察，不新增未經作者確認的採集資料。檢視紀錄與原研究進度獨立。"));select(current);return sec;
+}
+
+function render(d){const c=d.chars.find(x=>x.id==="cgalenna");if(!c)return;const w=d.worlds.find(x=>x.id===c.worldId);const fields=c.fields||[],field=k=>fields.find(x=>x.label===k)?.value||"";const refs=c.refs||[],items=c.tabs.find(x=>x.type==="gallery")?.items||[],articles=c.tabs.find(x=>x.type==="articles")?.items||[];paths=[...new Set([c.avatar,...refs.map(r=>r.img),...items.map(r=>r.img)].map(safe).filter(Boolean))];const root=document.getElementById("view");stopMotion10();root.replaceChildren();add(root,makeDesk(c,refs),makeCabinet18(),makeS09(),makeDist23(),makeAtlas23(w,c),makeSpecimens23(),makeMemories(),makeLaboratory12());refreshS09();refreshDist23();setDist23(false);
 const profile=section("feature","A01","田野之中","THE LONG READ");const story=e("div","story-layout"),body=e("article","story"),columns=e("div","story-columns");field("背景故事").split(/\n\s*\n/).filter(Boolean).forEach(p=>add(columns,e("p","",p)));add(body,e("h3","","出身、旅途與反轉世界"),columns);const box=e("aside","profile-box"),facts=e("dl");fields.filter(f=>!f.long).forEach(f=>fact(facts,f.label,f.value));add(box,e("h3","","人物資料欄"),facts);add(story,body,box);const more=e("div","more-fields");fields.filter(f=>f.long&&!["背景故事","主力隊伍"].includes(f.label)).forEach(f=>add(more,add(e("details"),e("summary","",f.label),e("div","bodytext",f.value))));const marginal=e("div","note-margin");const stamp=e("button","postmark");stamp.type="button";stamp.setAttribute("aria-label","檔案郵戳，點擊檢視背面");add(stamp,e("span","","SINNOH"),e("b","","文獻室"),e("span","","ARCHIVE 001"));stamp.onclick=()=>discover("stamp");add(marginal,note("註解與石板，先核對原件。"),botanical(),stamp);add(root,add(profile,story,more,marginal),makeShelf(c,refs));
 const roster=section("roster","A02","同行的六位夥伴","PARTY ROSTER"),rr=e("div","roster");field("主力隊伍").split(/\n\s*\n/).filter(Boolean).forEach((p,i)=>{const [name,...rest]=p.split("\n");add(rr,add(e("article"),e("span","number",String(i+1).padStart(2,"0")),e("h3","",name.replace(/^[①②③④⑤⑥]\s*/,"")),e("p","",rest.join("\n"))))});add(root,add(roster,rr));
 const plates=e("section","magazine");plates.id="plates";add(plates,add(e("div","mag-kicker mono"),e("span","","ILLUSTRATED SUPPLEMENT / B01"),e("span","","ORIGINAL ARTWORK")),add(e("div","mag-title"),e("h2","","圖像副刊｜角色設定圖"),e("span","","PLATES.")));const spread=e("div","mag-spread");refs.forEach((r,i)=>add(spread,art(r.img,"圖版 "+String(i+1).padStart(2,"0")+(r.caption?"｜"+r.caption:""),"",r.artist)));add(plates,spread,e("div","mag-foot mono",refs.length+" PLATES / CLICK TO VIEW ORIGINAL"));add(root,plates);

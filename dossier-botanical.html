@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>The Lost Dossier｜古董機關 17</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>The Lost Dossier｜私人遺物收藏櫃 18</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Klee+One:wght@400;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap">
 <style>
 :root{--paper:#eee8d9;--sheet:#f8f4e9;--ink:#252a23;--mut:#67695d;--rule:#a8aa96;--red:#9d3b31;--green:#263f34;--pale:#dfe1d1;--mono:"DM Mono",monospace;--serif:"Noto Serif TC","Songti TC",serif;--sans:"Noto Sans TC",sans-serif;--cond:"Barlow Condensed","Arial Narrow",sans-serif}
@@ -799,8 +799,51 @@ html[data-light] .puzzle-plate[data-restored=true] .engraving-top:after{content:
 html[data-light] .puzzle-plate[data-restored=true] .engraving-top>span:nth-child(2){display:none}
 .archive-count18{display:inline-block;padding:8px 12px;color:#394032;border:1px solid #8d8e74;background:#e7dec8;font:12px var(--mono);letter-spacing:.07em;margin:5px 0 13px}
 @media(max-width:420px){.noct18-fine{grid-template-columns:1fr}.noct18-readout{margin-left:0;flex-basis:100%}.noct18-tools .lab-btn{flex:1}}
+
+/* XVIII / Private Cabinet. Original SVG object prototypes, no OC artwork changes. */
+#cabinet .cab18-intro{font:14px/1.9 var(--serif);color:var(--mut);max-width:740px;margin:0 0 22px}
+.cab18-shell{background:#282e24;background-image:repeating-linear-gradient(96deg,#ffffff04 0 1px,transparent 1px 7px),linear-gradient(130deg,#3b4233,#242b22 75%);border:1px solid #8b7d58;outline:1px solid #4d5541;outline-offset:4px;padding:clamp(12px,2.6vw,30px);box-shadow:0 6px 0 #171d16,0 15px 32px #11171060;color:#eae3d3}
+.cab18-top{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:15px;padding:0 2px 13px;border-bottom:1px solid #777157}
+.cab18-top h3{font:500 clamp(20px,3vw,29px)/1.2 var(--serif);margin:6px 0 0;letter-spacing:.12em;color:#f2e8cd}
+.cab18-kicker{display:block;font:9px/1.5 var(--mono);letter-spacing:.13em;color:#c5b68d}
+.cab18-counter{font:11px var(--mono);letter-spacing:.04em;color:#d6c9a5;white-space:nowrap}
+.cab18-drawers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:7px;background:#171d16;border:1px solid #777058;box-shadow:inset 0 2px 10px #0008}
+.cab18-btn{min-height:40px;border:1px solid #aa9772;border-radius:2px;padding:8px 11px;font:12px/1.5 var(--serif);background:#e1d5b9;color:#393529;cursor:pointer;touch-action:manipulation}
+.cab18-btn:hover{background:#f2e8d0}.cab18-btn.primary{background:#5f0e0b;border-color:#9f5145;color:#f6e9d1}.cab18-btn.primary:hover{background:#80271f}
+.cab18-btn:focus-visible,.cab18-range input:focus-visible,.cab18-link:focus-visible{outline:2px solid #d9b678;outline-offset:3px}
+.cab18-btn[aria-pressed=true]{outline:1px solid #d9bc83;background:#c5b18a}
+.cab18-drawer.cab18-btn{display:flex;position:relative;flex-direction:column;align-items:center;justify-content:center;min-height:139px;gap:15px;border:1px solid #807456;border-top-color:#a69770;background:linear-gradient(125deg,#515745,#343b2e 65%,#252d23);box-shadow:0 3px 3px #0008,inset 0 0 0 3px #363b2d,inset 0 0 0 4px #78735a;padding:12px 8px;color:#eee2c2;transition:transform .2s,background .2s}
+.cab18-drawer.cab18-btn:hover,.cab18-drawer.cab18-btn[aria-pressed=true]{transform:translateY(2px);background:linear-gradient(120deg,#695743,#394032 70%);border-color:#c8ad77;outline:1px solid #b7a174}
+.cab18-drawerplate{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 6px 7px;width:100%;max-width:180px;min-height:67px;background:linear-gradient(135deg,#c7b184,#8d774e 28%,#dec99d 55%,#a38b5c);border:1px solid #e0c995;box-shadow:0 2px 2px #161c15aa,inset 0 0 0 2px #8f784b;color:#3c3020}
+.cab18-drawerplate:before,.cab18-drawerplate:after{content:"";position:absolute;top:5px;width:3px;height:3px;border-radius:50%;background:#635032;box-shadow:0 0 0 1px #ebd5a4}.cab18-drawerplate:before{left:4px}.cab18-drawerplate:after{right:4px}
+.cab18-number{font:9px var(--mono);letter-spacing:.14em}.cab18-objectname{font:600 12px/1.5 var(--serif);text-align:center}.cab18-state{font:9px var(--sans);color:#5c462c}.cab18-drawer[data-state=done] .cab18-state{color:#30482e;font-weight:700}
+.cab18-pull{height:12px;width:48px;border:3px solid #b39b66;border-top:4px solid #d9c292;border-radius:2px 2px 10px 10px;box-shadow:0 3px 3px #0d100d,inset 0 1px 2px #151a14}
+.cab18-placeholder{padding:34px 12px;text-align:center;border-bottom:1px solid #63644d;color:#c7bfa6;font:14px/1.8 var(--serif)}
+.cab18-desk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(12px,2.5vw,26px);margin-top:20px;align-items:start}
+.cab18-desk[hidden],.cab18-placeholder[hidden],.cab18-notice[hidden]{display:none!important}
+.cab18-visual{min-width:0;background:#171d17;border:1px solid #887854;padding:11px;box-shadow:inset 0 0 12px #070d08,0 3px 6px #111a12}
+.cab18-objecthead{padding:5px 5px 12px;position:relative}.cab18-objecthead h4{font:500 21px/1.4 var(--serif);color:#ede2c4;margin:6px 0 0;letter-spacing:.045em}
+.cab18-artbox{border:1px solid #9a875c;background:#1b2119;box-shadow:0 3px 9px #080c07;overflow:hidden}.cab18-artbox svg{display:block;width:100%;height:auto;aspect-ratio:480/340}
+.cab18-artbox[data-quiet=true] svg{filter:saturate(.78)}
+.cab18-options{display:flex;gap:7px;flex-wrap:wrap;padding:12px 3px 4px;align-items:center}
+.cab18-quiet{font:10px var(--mono);letter-spacing:.14em;color:#b8b9ac;margin:5px 0;flex-basis:100%}
+.cab18-range{display:grid;grid-template-columns:minmax(74px,auto) 1fr 36px;gap:8px;align-items:center;flex-basis:100%;color:#e2d9be;font:11px var(--serif);min-height:36px}
+.cab18-range input{width:100%;min-width:0;accent-color:#bda16d}.cab18-range output{font:11px var(--mono);text-align:center;color:#e1d3ab;border:1px solid #776b50;padding:6px 0}
+.cab18-panel{position:relative;min-width:0;background:#e6dbc2;background-image:var(--grain8);color:#342e24;border:1px solid #b6a582;padding:clamp(14px,2.6vw,27px);box-shadow:0 3px 0 #a18e69,0 7px 15px #141b1466}
+.cab18-panel .cab18-kicker{color:#6e513b}.cab18-facts{margin:13px 0 14px}.cab18-facts div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px solid #b8a98a;font:12px/1.7 var(--serif)}.cab18-facts dt{color:#70634b}.cab18-facts dd{margin:0;color:#363127}
+.cab18-copy{font:14px/1.95 var(--serif);white-space:pre-wrap;color:#342e24;margin:10px 0 16px}.cab18-note{margin:0 0 20px;border-left:2px solid #825147;padding:5px 0 5px 12px;color:#60483a;font:12px/1.8 var(--serif)}
+.cab18-exp-label{border-top:1px solid #b6a483;padding:14px 0 10px}.cab18-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.cab18-small{flex-basis:100%;font:11px/1.8 var(--serif);color:#675945;margin:4px 0}
+.cab18-notice{padding:10px 12px;margin:12px 0 0;background:#d5c9aa;color:#3e4534;border-left:2px solid #647057;font:12px/1.7 var(--serif)}
+.cab18-link{color:#5f0e0b;text-decoration:underline;text-underline-offset:3px;font:12px var(--serif);padding:9px 1px}
+.cab18-keyrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;gap:5px}.cab18-keyrow .cab18-btn{padding:6px 0;font:13px var(--mono)}
+.cab18-researched{display:inline-block;border:1px solid #a3b48b;padding:3px 7px;color:#cbdab3;font:10px var(--serif);margin-top:8px;transform:rotate(-3deg)}
+.cab18-hidden-note{flex-basis:100%;background:#d4c7a8;border:1px dashed #947c54;padding:12px;font:12px/1.75 var(--serif)}.cab18-hidden-note p{margin:5px 0 0}
+.cab18-disclaimer{font:11px/1.8 var(--serif);color:var(--mut);margin:17px 0 0}
+@media(max-width:850px){.cab18-drawers{grid-template-columns:repeat(2,minmax(0,1fr))}.cab18-drawer.cab18-btn{min-height:110px;gap:10px}.cab18-desk{grid-template-columns:1fr}.cab18-objectname{font-size:12px}}
+@media(max-width:420px){.cab18-shell{padding:10px}.cab18-top{align-items:start;gap:8px}.cab18-counter{font-size:10px}.cab18-drawers{gap:5px;padding:5px}.cab18-drawer.cab18-btn{min-height:105px;padding:8px 6px}.cab18-drawerplate{min-height:61px}.cab18-objectname{font-size:11px}.cab18-panel{padding:15px}.cab18-objecthead h4{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.cab18-drawer{transition:none!important}}
 </style></head><body>
-<header class="top"><div class="top-inner"><span class="mono">OC / ARCHIVE · LOST DOSSIER 17</span><nav class="archive-nav121" aria-label="頁面導覽"><a href="#desk">封面</a><a href="#memories">夾頁</a><a href="#laboratory">研究室</a><a href="#sealed">收藏冊</a><a href="#dossier">卷宗</a><a href="#issues">刊物</a><a href="#letters">信件</a><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav class="archive-controls121" aria-label="顯示與版本"><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false">動態：開啟</button><button id="lampToggle" class="lamp-switch" type="button" aria-pressed="false"><span class="lamp-dot" aria-hidden="true"></span><span id="lampLabel">夜間研究室</span></button><button id="botanicalOpen153" class="botanical-open153" type="button">匯入植物素材</button><input id="botanicalInput153" type="file" accept=".json,application/json" hidden><a href="./dossier-kombu.html">15.2</a><a href="./">正式檔案館</a></nav></div></header>
+<header class="top"><div class="top-inner"><span class="mono">OC / ARCHIVE · LOST DOSSIER 18</span><nav class="archive-nav121" aria-label="頁面導覽"><a href="#desk">封面</a><a href="#cabinet">遺物櫃</a><a href="#memories">夾頁</a><a href="#laboratory">研究室</a><a href="#sealed">收藏冊</a><a href="#dossier">卷宗</a><a href="#issues">刊物</a><a href="#letters">信件</a><a href="#feature">人物</a><a href="#roster">隊伍</a><a href="#plates">圖版</a><a href="#gallery">圖庫</a><a href="#journal">手記</a><a href="#chronicle">年表</a></nav><nav class="archive-controls121" aria-label="顯示與版本"><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false">動態：開啟</button><button id="lampToggle" class="lamp-switch" type="button" aria-pressed="false"><span class="lamp-dot" aria-hidden="true"></span><span id="lampLabel">夜間研究室</span></button><button id="botanicalOpen153" class="botanical-open153" type="button">匯入植物素材</button><input id="botanicalInput153" type="file" accept=".json,application/json" hidden><a href="./dossier-kombu.html">15.2</a><a href="./">正式檔案館</a></nav></div></header>
 <div id="livingVeil" aria-hidden="true"></div><main class="paper"><div class="issue mono"><span>Vol. 01 / No. 001</span><span>Fictional publication · OC archive</span></div><header class="mast"><div class="mast-side">神奧地區<br>人物與田野文獻<br><span class="mono">SINNOH</span></div><div class="mast-title"><b>The Sinnoh Chronicle</b><span>神奧紀事報</span></div><div class="mast-side">週末人物特刊<br>圖像與故事專輯<br><span class="mono">WEEKEND EDITION</span></div></header><div class="edition"><strong>人物專題 / CHARACTER FEATURE</strong><div class="ticker"><a href="#feature">田野筆記</a><a href="#plates">圖像副刊</a><a href="#chronicle">歷史紀事</a></div></div><p id="botanicalStatus153" class="botanical-status153" role="status" hidden></p><div id="view"></div><div class="asset-credit">裝飾素材：<a href="https://commons.wikimedia.org/wiki/File:Herbarium_specimen.jpg" target="_blank" rel="noopener">Herbarium specimen — GeorgieMcD（CC0）</a>；<a href="https://commons.wikimedia.org/wiki/File:Lettre_de_Jos%C3%A9phine_%C3%A0_Napol%C3%A9on._Page_1_-_Archives_Nationales_-_AE-I-11-12-6-4.jpg" target="_blank" rel="noopener">1809 年手稿 — Archives nationales（公有領域）</a>。皆為裝飾資料，非 OC 設定。<br>乾燥花攝影：kokokara — <a href="https://www.pexels.com/photo/dried-flowers-on-a-white-surface-6455885/" target="_blank" rel="noopener">乾燥花與光影</a>、<a href="https://www.pexels.com/photo/brown-and-white-dried-flowers-on-a-flat-surface-6455888/" target="_blank" rel="noopener">棕白花枝</a>；Allie — <a href="https://www.pexels.com/photo/leaves-and-dried-flowers-15093258/" target="_blank" rel="noopener">壓花與葉片</a>（<a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>）。照片為裝飾用途，僅調整顯示構圖與邊緣融合。</div><footer class="footer"><span>虛構刊物・設計實驗。內容取自 OC 檔案館，圖片原樣引用；本頁唯讀。</span><a href="./">返回正式檔案館 ↗</a></footer></main>
 <dialog id="letterDialog" class="letter-dialog" aria-labelledby="letterTitle"><div class="dialogbar"><span class="mono">ARCHIVE / PRIVATE CORRESPONDENCE</span><button id="closeLetter" type="button">收起文件 ×</button></div><article class="letter-sheet"><div class="letter-meta"><span id="letterCode"></span><span>EXPERIMENTAL FICTION</span></div><h2 id="letterTitle"></h2><div id="letterBody" class="letter-body"></div><footer id="letterSignature"></footer><p class="letter-disclaimer">衍生創作示意，並非原始角色設定，不代表既定劇情。</p></article></dialog><dialog id="lightbox"><div class="dialogbar"><span id="count" class="mono"></span><a id="original" target="_blank" rel="noopener">開啟原圖 ↗</a><div><button id="prev" aria-label="上一張">←</button> <button id="next" aria-label="下一張">→</button> <button id="close">關閉 ×</button></div></div><img id="full" alt="原始作品"></dialog>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
@@ -1443,7 +1486,177 @@ function makeMail(){const s=section("letters","D01","私人通信收藏","CORRES
  const flap=e("span","living-flap");flap.setAttribute("aria-hidden","true");add(b,add(e("span","envelope"),insert,flap,e("span","seal",l.mark)),e("span","mono","FROM / "+l.from+"　→　"+l.to),e("strong","",l.title),e("span","mail-status","未拆封・點擊開啟"));add(g,b)});return add(s,e("p","shelf-note","以下三封信是依原始人物關係延伸的虛構信件，非既定劇情。"),g)}
 function makeAds(){const s=section("classifieds","D02","本期廣告與公告","CLASSIFIEDS / FICTIONAL"),g=e("div","ads");const ads=[["✦ ✦ ✦","七星餐廳","研究結束後，也請記得好好吃飯。","查看餐廳附錄",()=>discover("menu")],["A · Z","水脈圖書館","古代文獻、神話與地方歷史。研究者的紙上旅程。","閱讀館藏公告",()=>showLetter("NOTICE / LIBRARY",{title:"文獻室公告",body:"敬請讀者妥善保管借閱文獻，勿自行更改原件。研究註記請另紙書寫。\n\n這是一則為版面設計的虛構公告。",sign:"水脈圖書館・虛構廣告"})],["S H A","神奧地區歷史學會","田野筆記與古代遺跡研究。讓失落的歷史重新被閱讀。","查看學會公告",()=>showLetter("NOTICE / SOCIETY",{title:"田野文獻整理公告",body:"歡迎研究者將歷史文獻及田野筆記分類整理。珍貴原件應保持原狀。\n\n本公告僅為實驗版衍生設計。",sign:"神奧地區歷史學會・虛構廣告"})]];ads.forEach(([icon,title,desc,cta,fn])=>{const b=e("button","",cta);b.type="button";b.onclick=fn;add(g,add(e("article","ad"),e("span","mono","FICTIONAL ADVERTISEMENT"),e("span","ad-icon",icon),e("h3","",title),e("p","",desc),b))});const reset=e("button","","重置探索紀錄");reset.type="button";reset.onclick=()=>{found.clear();opened.clear();writeStore("kombu15-gazette12-eggs",[]);writeStore("kombu15-gazette12-mail",[]);refreshSecrets();mailStatus()};const count=e("span","","隱藏剪報 0 / 3 已發現");count.id="secretCount";const slip=e("div","secret-slip","恭喜找到全部三張隱藏剪報。檔案館授予你：名譽石頭採訪員。");slip.id="secretSlip";slip.hidden=true;return add(s,g,add(e("div","secret-status"),count,reset),slip)}
 
-function render(d){const c=d.chars.find(x=>x.id==="cgalenna");if(!c)return;const w=d.worlds.find(x=>x.id===c.worldId);const fields=c.fields||[],field=k=>fields.find(x=>x.label===k)?.value||"";const refs=c.refs||[],items=c.tabs.find(x=>x.type==="gallery")?.items||[],articles=c.tabs.find(x=>x.type==="articles")?.items||[];paths=[...new Set([c.avatar,...refs.map(r=>r.img),...items.map(r=>r.img)].map(safe).filter(Boolean))];const root=document.getElementById("view");stopMotion10();root.replaceChildren();add(root,makeDesk(c,refs),makeMemories(),makeLaboratory12());
+
+/* XVIII / private cabinet. Author-supplied object records; interactions are explicitly experimental. */
+const CAB18_KEY="kombu18-private-cabinet-v1";
+const objects18=[
+ {id:"crystal",no:"001",title:"白金寶珠的碎片",en:"PLATINUM FRAGMENT",owner:"伽連納",origin:"歸途洞窟",desc:"用黑色絨布小心包裹的半透明暗色結晶，表面帶著微弱的金屬光澤。\n\n靠近時能感覺到周圍的空氣變得異常安靜，甚至聽不見窗外的海浪聲。",note:"伽連納一年前在歸途洞窟失聯七十二小時後，帶回來的東西。"},
+ {id:"compass",no:"002",title:"失準的黃銅田野羅盤",en:"FIELD COMPASS",owner:"伽連納",origin:"曾帶入歸途洞窟",desc:"錶殼上滿是刮痕與洗不掉的紅土痕跡，背面刻著「G」字樣。\n\n自從帶進過歸途洞窟後，它的指針就再也不指向北方。",note:"會對「時空裂縫」產生反應，持續向逆時針偏轉。"},
+ {id:"keys",no:"003",title:"水脈禁書區的黃銅鑰匙串",en:"RESTRICTED STACKS",owner:"索蕾",origin:"水脈禁書區",desc:"掛在索蕾西裝馬甲口袋旁的復古鑰匙串，共有五把造型各異的黃銅鑰匙，其中一把齒痕特別奇特的鑰匙上，還留著被蜈蚣王咬過的小小牙印。",note:"至於為何會出現在小連家，恩對。"},
+ {id:"rubbing",no:"004",title:"伽勒爾紅陶拓本",en:"TERRACOTTA RUBBING",owner:"伽連納／伽勒爾哭哭面具",origin:"伽勒爾沙塵窪地",desc:"伽連納從伽勒爾沙塵窪地帶回來的炭筆拓本，紙張邊緣被折得方方正正，角落還留著一塊小小的焦痕（被伽勒爾哭哭面具的鬼火不小心燙的）。",note:"上面刻著與神奧古文字極為相似的扭曲紋路。"}
+];
+const cabDefaults18=()=>({seen:[],studied:[],unwrapped:false,angle:0,back:false,proximity:0,key:0,keyBack:false,inspected:[],drawer:false,unfolded:false});
+let cab18=cabDefaults18();
+try{const p=readStore(CAB18_KEY,null);if(p&&typeof p==="object"){const valid=objects18.map(o=>o.id);for(const k of ["seen","studied"])if(Array.isArray(p[k]))cab18[k]=[...new Set(p[k].filter(x=>valid.includes(x)))];for(const k of ["unwrapped","back","keyBack","drawer","unfolded"])cab18[k]=p[k]===true;for(const [k,min,max] of [["angle",-60,60],["proximity",0,100],["key",0,4]])if(Number.isFinite(p[k]))cab18[k]=Math.max(min,Math.min(max,Math.round(p[k])));if(Array.isArray(p.inspected))cab18.inspected=[...new Set(p.inspected.filter(n=>Number.isInteger(n)&&n>=0&&n<=4))]}}catch(_){}
+function saveCab18(){writeStore(CAB18_KEY,cab18)}
+function studyCab18(id){if(!cab18.studied.includes(id))cab18.studied.push(id);if(!cab18.seen.includes(id))cab18.seen.push(id);saveCab18()}
+let artSerial18=0;
+function objectArt18(kind,opts={}){
+ const uid="cab18-"+(++artSerial18),s=s09("svg",{viewBox:"0 0 480 340",role:"img","aria-label":opts.label||objects18.find(o=>o.id===kind)?.title||"收藏物示意圖"});
+ const defs=s09("defs"),url=k=>"url(#"+uid+"-"+k+")";
+ function grad(k,stops,radial=false){const g=s09(radial?"radialGradient":"linearGradient",{id:uid+"-"+k,...(radial?{cx:"35%",cy:"26%",r:"85%"}:{x1:"0%",y1:"0%",x2:"100%",y2:"100%"})});stops.forEach(([o,c])=>g.append(s09("stop",{offset:o,"stop-color":c})));defs.append(g)}
+ grad("felt",[["0%","#40473a"],["55%","#242c23"],["100%","#151c15"]],true);
+ grad("black",[["0%","#3c3b40"],["48%","#17191d"],["100%","#090d10"]]);
+ grad("brass",[["0%","#49361f"],["15%","#b29a64"],["33%","#ecd2a0"],["47%","#957643"],["66%","#cdb07b"],["82%","#72603b"],["100%","#3f3221"]]);
+ grad("paper",[["0%","#f2e6c6"],["55%","#ddc99e"],["100%","#b29a70"]]);
+ grad("crystal",[["0%","#81808f"],["25%","#484850"],["57%","#202631"],["80%","#555063"],["100%","#151c25"]]);
+ grad("facet",[["0%","#a5a5b0"],["45%","#51596b"],["100%","#212833"]]);
+ grad("rust",[["0%","#784c34"],["100%","#3d2b20"]]);
+ const sh=s09("filter",{id:uid+"-shadow",x:"-40%",y:"-40%",width:"180%",height:"190%"});sh.append(s09("feDropShadow",{dx:2,dy:5,stdDeviation:4,"flood-color":"#070906","flood-opacity":.7}));defs.append(sh);s.append(defs);
+ const P=(d,attrs={})=>s09("path",{d,fill:"none",...attrs}),R=(x,y,w,h,attrs={})=>s09("rect",{x,y,width:w,height:h,...attrs}),C=(x,y,r,attrs={})=>s09("circle",{cx:x,cy:y,r,...attrs}),T=(x,y,t,attrs={})=>s09("text",{x,y,"font-family":"Georgia, serif","font-size":10,fill:"#d3c5a0",...attrs},t);
+ s.append(R(0,0,480,340,{fill:url("felt")}),R(9,9,462,322,{rx:2,fill:"none",stroke:"#786b49","stroke-width":.9}),R(15,15,450,310,{fill:"none",stroke:"#a18d5b","stroke-width":.35,opacity:.7}));
+ let seed=721;const rand=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+ for(let i=0;i<145;i++){const x=20+rand()*440,y=20+rand()*300;s.append(P("M"+x+" "+y+"l"+(1+rand()*2)+" "+(rand()-.5),{stroke:i%2?"#a59b75":"#080d09",opacity:.12,"stroke-width":.6}))}
+ [[20,20],[460,20],[20,320],[460,320]].forEach(([x,y])=>s.append(C(x,y,3.1,{fill:url("brass"),stroke:"#5d4b31","stroke-width":.6})));
+ const g=s09("g",{class:"cab18-art-object"});s.append(g);
+ if(kind==="crystal"){
+  const open=opts.open===true,a=opts.angle||0;
+  g.append(P("M100 105L168 62 334 68 388 130 370 266 141 275 88 220Z",{fill:url("black"),stroke:"#44414a","stroke-width":1.2,filter:url("shadow")}));
+  ["M100 105Q170 131 141 275","M168 62Q178 151 88 220","M334 68Q312 139 370 266","M388 130Q301 178 141 275","M106 249Q216 219 360 264"].forEach(d=>g.append(P(d,{stroke:"#5a5860","stroke-width":1,opacity:.55})));
+  if(open){
+   const gem=s09("g",{transform:"translate(240 163) skewY("+(a*.13)+") scale("+(1-Math.abs(a)*.005)+",1) translate(-240 -163)",filter:url("shadow")});
+   gem.append(P("M173 112L223 66 278 83 322 136 297 233 243 260 187 222 151 158Z",{fill:url("crystal"),stroke:"#8c8997","stroke-width":1.2}));
+   const facets=[["M223 66L211 130 173 112Z","#777d8d"],["M223 66L278 83 257 132 211 130Z",url("facet")],["M278 83L322 136 257 132Z","#444858"],["M151 158L173 112 211 130 198 185Z","#353e4a"],["M211 130L257 132 275 190 198 185Z",url("crystal")],["M257 132L322 136 297 233 275 190Z","#252e3a"],["M198 185L275 190 243 260 187 222Z","#505466"],["M275 190L297 233 243 260Z","#242a35"]];
+   facets.forEach(([d,fill])=>gem.append(P(d,{fill,stroke:"#777985","stroke-width":.7,"stroke-opacity":.65})));
+   gem.append(P("M223 69L211 130 257 132 278 86",{stroke:"#c1bec7","stroke-width":1.3,opacity:.68}),P("M173 112L198 185 187 222M257 132L275 190 243 260",{stroke:"#aca8b7","stroke-width":.7,opacity:.43}),P("M212 145Q246 127 259 152T252 194",{stroke:"#a7b4b7","stroke-width":.9,opacity:.35}));
+   g.append(gem);
+  }else{g.append(P("M108 104L333 68 386 130 318 230 143 274 159 156Z",{fill:url("black"),stroke:"#65616a","stroke-width":1.1}),P("M108 104Q236 147 318 230M159 156L333 68M159 156Q228 195 143 274",{stroke:"#85808a","stroke-width":1,opacity:.38}));g.append(T(241,179,"SEALED IN VELVET",{"text-anchor":"middle","font-size":9,"letter-spacing":2,fill:"#969399"}))}
+ }else if(kind==="compass"){
+  const x=240,y=172,face=s09("g",{filter:url("shadow")});g.append(face);
+  face.append(C(x,y,119,{fill:url("brass"),stroke:"#80663d","stroke-width":2}),C(x,y,109,{fill:"#292d25",stroke:"#e4c998","stroke-width":1.2}),C(x,y,104,{fill:url("brass"),stroke:"#6c5738","stroke-width":1.1}),C(x,y,94,{fill:opts.back?"#9c8355":url("paper"),stroke:"#705b39","stroke-width":1.2}));
+  face.append(R(222,35,36,21,{rx:5,fill:url("brass"),stroke:"#55432a"}),C(240,38,10,{fill:"none",stroke:"#cfb37b","stroke-width":4}));
+  for(let i=0;i<24;i++){const t=i*15*Math.PI/180,px=x+113*Math.sin(t),py=y-113*Math.cos(t);face.append(C(px,py,1.35,{fill:i%3?"#685331":"#e8ce99"}))}
+  for(let i=0;i<22;i++){const t=rand()*Math.PI*2,r=102+rand()*13,px=x+r*Math.cos(t),py=y+r*Math.sin(t);face.append(P("M"+px+" "+py+"l"+(rand()*8-4)+" "+(rand()*5-2.5),{stroke:i%3?"#715435":"#e8c99a","stroke-width":.8,opacity:.7}))}
+  face.append(P("M137 219q-6 17 12 32l13 -2 -8 -11 9 -3 -7 -16Z",{fill:url("rust"),opacity:.68}),P("M318 94l11 5 3 17 -9 3 -10 -12Z",{fill:"#80452f",opacity:.6}));
+  if(opts.back){
+   face.append(C(x,y,76,{fill:"none",stroke:"#63502e","stroke-width":.75}),C(x,y,70,{fill:"none",stroke:"#c2a978","stroke-width":.5}),T(x,189,"G",{"text-anchor":"middle","font-size":61,"font-style":"italic",fill:"#554329"}),T(x,235,"FIELD EQUIPMENT",{"text-anchor":"middle","font-size":8,"letter-spacing":2,fill:"#5c482c"}));
+   for(let i=0;i<16;i++)face.append(P("M"+(180+rand()*120)+" "+(113+rand()*120)+"l"+(rand()*12-6)+" "+(rand()*4-2),{stroke:"#6f5837","stroke-width":.7,opacity:.55}));
+  }else{
+   [32,65,87].forEach(r=>face.append(C(x,y,r,{fill:"none",stroke:"#826b44","stroke-width":.7})));
+   for(let i=0;i<72;i++){const t=i*Math.PI/36,r=i%6===0?77:82;face.append(P("M"+(x+r*Math.sin(t))+" "+(y-r*Math.cos(t))+"L"+(x+87*Math.sin(t))+" "+(y-87*Math.cos(t)),{stroke:"#6c593b","stroke-width":i%6===0?1.2:.6}))}
+   ["N","E","S","W"].forEach((v,i)=>{const t=i*Math.PI/2;face.append(T(x+71*Math.sin(t),y+3-71*Math.cos(t),v,{"text-anchor":"middle","font-size":12,fill:"#4f422d"}))});
+   for(let i=0;i<8;i++){const a=i*45;face.append(P("M240 119L232 172 240 225 248 172Z",{fill:i%2?"#ad986a":"#7e785e",opacity:.32,transform:"rotate("+a+" 240 172)"}))}
+   const needle=s09("g",{class:"cab18-needle",transform:"rotate("+(-52-(opts.proximity||0)*1.8)+" 240 172)"});
+   needle.append(P("M240 106L230 172 240 187 250 172Z",{fill:"#792d27",stroke:"#512c22","stroke-width":.8}),P("M240 238L230 172 240 157 250 172Z",{fill:"#59604d",stroke:"#3b4836","stroke-width":.8}),C(x,y,6,{fill:url("brass"),stroke:"#5d4d33","stroke-width":.8}));face.append(needle);
+   face.append(T(x,267,"G. / FIELD SERIES",{"text-anchor":"middle","font-size":7,fill:"#69563b","letter-spacing":1}));
+  }
+ }else if(kind==="keys"){
+  const selected=opts.key??0,all=opts.all===true,back=opts.back===true;
+  function keyShape(i,x,y,angle,scale){
+   const k=s09("g",{transform:"translate("+x+" "+y+") rotate("+angle+") scale("+scale+")",filter:url("shadow")});
+   const bows=["M-16 0C-32 -19 -10 -33 0 -21C10 -33 32 -19 16 0L9 10H-9Z","M0 -31L23 -9 13 10H-13L-23 -9Z","M-19 -20Q0 -37 19 -20L23 -2 11 12H-11L-23 -2Z","M0 -30C27 -30 31 10 0 12C-31 10 -27 -30 0 -30Z","M-22 -17L-10 -27 0 -18 10 -27 22 -17 15 11H-15Z"];
+   k.append(P(bows[i],{fill:url("brass"),stroke:"#60482e","stroke-width":1}),C(0,-9,8,{fill:"#24291f",stroke:"#665433","stroke-width":1}),R(-6,9,12,113,{rx:2,fill:url("brass"),stroke:"#59462e","stroke-width":.9}));
+   const bits=["M6 100H28V111H19V120H6Z","M6 91H26V101H17V108H28V121H6Z","M6 85H30V95H20V103H34V113H19V125H6Z","M6 99H33V107H24V117H16V125H6Z","M6 88H22V100H34V109H23V123H6Z"];
+   k.append(P(bits[i],{fill:url("brass"),stroke:"#59452d","stroke-width":.9}),P("M-2 15V116",{stroke:"#e9d1a1","stroke-width":1,opacity:.8}));
+   if(i===2){k.append(P("M19 92l-4 5m9 -2l-4 5",{stroke:"#3b2d20","stroke-width":2,"stroke-linecap":"round"}));if(back)k.append(P("M12 94l-4 4m8 -1l-4 4",{stroke:"#3b2d20","stroke-width":1.5,"stroke-linecap":"round"}))}
+   if(!all)k.append(T(0,67,String(i+1).padStart(2,"0"),{transform:"rotate(90 0 67)","text-anchor":"middle",fill:"#675033","font-size":6}));
+   g.append(k);
+  }
+  if(all){g.append(C(240,83,35,{fill:"none",stroke:"#b89e6a","stroke-width":9}),C(240,83,35,{fill:"none",stroke:"#e4ca98","stroke-width":1.1}));for(let i=0;i<5;i++)keyShape(i,240+(i-2)*37,104+Math.abs(i-2)*8,(i-2)*-18,.86)}
+  else{keyShape(selected,240,87,back?-28:18,1.48);g.append(T(37,296,"DETAIL / "+String(selected+1).padStart(2,"0"),{"font-size":9,"letter-spacing":1.6}))}
+ }else{
+  const open=opts.open===true;
+  if(open){
+   const sheet=s09("g",{filter:url("shadow")});g.append(sheet);
+   sheet.append(P("M52 55L177 52 279 57 422 52 420 144 425 281 291 285 174 282 55 287 58 167Z",{fill:url("paper"),stroke:"#9c8159","stroke-width":1.1}));
+   sheet.append(P("M236 55L239 283M54 169L423 168",{stroke:"#8d7450","stroke-width":1.4,opacity:.57}),P("M239 55L242 283M54 172L423 171",{stroke:"#fff0c7","stroke-width":.8,opacity:.6}));
+   const ink=s09("g",{transform:"translate(240 169)",stroke:"#584838",fill:"none","stroke-linecap":"round","stroke-linejoin":"round"});sheet.append(ink);
+   [46,75,98].forEach((r,i)=>ink.append(C(0,0,r,{stroke:"#6b5640","stroke-width":i===1?2:.8,opacity:.8,"stroke-dasharray":i===0?"8 3":"none"})));
+   ink.append(P("M-96 -42Q-49 -84 -16 -27T58 -20L95 -42M-89 45Q-53 6 -14 42T92 39M-39 -91L-18 -48 -29 -16 0 23 33 -17 17 -46 40 -91M-66 73L-31 54 0 96 36 54 67 73",{stroke:"#514234","stroke-width":3,opacity:.85}));
+   for(let i=0;i<12;i++){const a=i*30;ink.append(P("M-8 -111L0 -119 8 -111 0 -102Z",{transform:"rotate("+a+")",fill:"#6d5741","fill-opacity":.64,"stroke-width":.7}))}
+   for(let i=0;i<120;i++){const px=72+rand()*330,py=74+rand()*190;sheet.append(P("M"+px+" "+py+"l"+(rand()*3-1.5)+" "+(rand()*3-1.5),{stroke:"#624d37","stroke-width":.6,opacity:.18}))}
+   sheet.append(P("M390 281q-11 -11 7 -18l-2 -12 15 1 12 18 3 12Z",{fill:"#614533",opacity:.75}),P("M401 281l-6 -9 8 -8 10 3 8 14Z",{fill:"#3d2e24",opacity:.88}),T(68,76,"GALAR / FIELD RUBBING",{"font-size":9,"letter-spacing":1.4,fill:"#755c42"}));
+  }else{
+   g.append(P("M157 79L315 76 331 249 153 253Z",{fill:"#ab9267",stroke:"#806a48",filter:url("shadow")}),P("M150 69L310 66 327 240 151 243Z",{fill:url("paper"),stroke:"#9b845f","stroke-width":1}),P("M150 69L234 155 310 66M234 155L151 243M234 155L327 240",{stroke:"#aa9067","stroke-width":.7,opacity:.65}),P("M298 237l10 -14 16 3 3 14Z",{fill:"#513b2e",opacity:.7}),T(239,159,"FIELD RUBBING",{"text-anchor":"middle","font-size":10,"letter-spacing":1.6,fill:"#725b40"}));
+   g.append(P("M231 68L246 243",{stroke:"#9c825a","stroke-width":6,opacity:.5}));
+  }
+ }
+ return s;
+}
+function makeCabinet18(){
+ const sec=section("cabinet","X00","私人遺物收藏櫃","PRIVATE CABINET / XVIII");
+ add(sec,e("p","cab18-intro","四件私人物件，四份尚待整理的研究紀錄。打開抽屜，檢視原始設定及可操作的物件原型。"));
+ const shell=e("div","cab18-shell"),top=e("div","cab18-top"),counter=e("span","cab18-counter");
+ add(top,add(e("div"),e("span","cab18-kicker","CABINET OF PRIVATE OBJECTS"),e("h3","","私人收藏・四件")),counter);
+ const drawers=e("div","cab18-drawers"),desk=e("div","cab18-desk"),visual=e("div","cab18-visual"),panel=e("article","cab18-panel"),notice=e("p","cab18-notice");
+ notice.setAttribute("role","status");notice.setAttribute("aria-live","polite");
+ let active=null;
+ const labelStatus=o=>cab18.studied.includes(o.id)?"已研究":cab18.seen.includes(o.id)?"檢視中":"尚未發現";
+ function btn(t,fn,extra=""){const b=e("button","cab18-btn "+extra,t);b.type="button";b.onclick=fn;return b}
+ function updateDrawers(){
+   counter.textContent=cab18.studied.length+" / 4  已研究";
+   drawers.querySelectorAll("button").forEach(b=>{const o=objects18.find(o=>o.id===b.dataset.id);b.setAttribute("aria-pressed",String(o.id===active));b.dataset.state=cab18.studied.includes(o.id)?"done":cab18.seen.includes(o.id)?"seen":"new";b.querySelector(".cab18-state").textContent=labelStatus(o)});
+ }
+ function setNotice(t){notice.textContent=t||"";notice.hidden=!t}
+ function show(id){
+   active=id;const o=objects18.find(x=>x.id===id);if(!o)return;
+   if(!cab18.seen.includes(id))cab18.seen.push(id);saveCab18();updateDrawers();desk.hidden=false;draw();setNotice("");
+ }
+ objects18.forEach(o=>{const b=btn("",()=>show(o.id),"cab18-drawer");b.dataset.id=o.id;b.setAttribute("aria-pressed","false");b.setAttribute("aria-label","開啟 "+o.title);const plate=e("div","cab18-drawerplate");add(plate,e("span","cab18-number","No. "+o.no),e("span","cab18-objectname",o.title),e("small","cab18-state",labelStatus(o)));add(b,plate,e("span","cab18-pull"));drawers.append(b)});
+ const placeholder=e("div","cab18-placeholder");add(placeholder,e("span","cab18-kicker","SPECIMEN REGISTER / 018"),e("p","","選擇一個黃銅抽屜，開始檢視收藏物。"));
+ const options=e("div","cab18-options"),artbox=e("div","cab18-artbox"),head=e("div","cab18-objecthead"),facts=e("dl","cab18-facts"),copy=e("p","cab18-copy"),note=e("blockquote","cab18-note"),actions=e("div","cab18-actions");
+ add(visual,head,artbox,options);add(panel,e("span","cab18-kicker","AUTHOR'S OBJECT RECORD"),facts,copy,note,e("span","cab18-kicker cab18-exp-label","INTERACTION PROTOTYPE / 暫定互動"),actions,notice);
+ add(desk,visual,panel);desk.hidden=true;
+ const setArt=(kind,opts)=>{artbox.replaceChildren(objectArt18(kind,opts));artbox.dataset.kind=kind};
+ function record(id,msg){studyCab18(id);updateDrawers();setNotice(msg)}
+ function controlRange(label,min,max,val,change){const row=e("label","cab18-range"),v=e("output","",String(val)),input=e("input");input.type="range";input.min=String(min);input.max=String(max);input.value=String(val);input.setAttribute("aria-label",label);input.oninput=()=>{v.textContent=input.value;change(Number(input.value))};add(row,e("span","",label),input,v);return row}
+ function draw(){
+  const o=objects18.find(x=>x.id===active);if(!o)return;placeholder.hidden=true;head.replaceChildren(e("span","cab18-kicker","OBJECT "+o.no+" / "+o.en),e("h4","",o.title));
+  facts.replaceChildren();fact(facts,"持有者",o.owner);fact(facts,"來源",o.origin);
+  copy.textContent=o.desc;note.textContent=o.note;options.replaceChildren();actions.replaceChildren();artbox.dataset.quiet="false";
+  if(active==="crystal"){
+   const update=()=>{setArt("crystal",{open:cab18.unwrapped,angle:cab18.angle});artbox.dataset.quiet=String(cab18.unwrapped)};
+   update();
+   options.append(btn(cab18.unwrapped?"重新包裹絨布":"掀開黑色絨布",()=>{cab18.unwrapped=!cab18.unwrapped;saveCab18();draw();if(cab18.unwrapped)setNotice("絨布已掀開。周遭異常安靜。")}));
+   if(cab18.unwrapped){
+    options.append(controlRange("轉動結晶",-60,60,cab18.angle,v=>{cab18.angle=v;saveCab18();update()}));
+    actions.append(btn("記錄結晶觀測",()=>record("crystal","已記錄：暗色結晶、金屬光澤與異常寂靜。"),"primary"),btn("取出田野羅盤",()=>show("compass")));
+   }else actions.append(e("p","cab18-small","掀開絨布，檢視結晶的表面。"));
+   if(cab18.unwrapped)options.append(e("p","cab18-quiet","SILENT FIELD / 靜默觀察"));
+  }else if(active==="compass"){
+   const update=()=>setArt("compass",{back:cab18.back,proximity:cab18.proximity});
+   update();options.append(btn(cab18.back?"翻回正面":"翻看錶殼背面",()=>{cab18.back=!cab18.back;saveCab18();draw();if(cab18.back)setNotice("背面刻著 G。")}));
+   if(cab18.seen.includes("crystal")){
+    options.append(controlRange("靠近寶珠碎片",0,100,cab18.proximity,v=>{cab18.proximity=v;saveCab18();update();setNotice(v>=75?"指針出現明顯逆時針偏轉（互動測試）。":"逐步移近碎片，觀察指針。")}));
+    actions.append(btn("記錄羅盤觀測",()=>{if(cab18.proximity<75){setNotice("先將羅盤移近碎片，觀察偏轉。");return}if(cab18.back){setNotice("請翻回羅盤正面，檢視指針。");return}record("compass","已記錄：失準羅盤的異常偏轉。此關聯為暫定互動。")},"primary"));
+   }else actions.append(btn("先檢視寶珠碎片",()=>show("crystal")));
+   actions.append(e("p","cab18-small","原設定：羅盤會對時空裂縫產生反應。與碎片的連動僅為介面測試，不代表已確認劇情。"));
+  }else if(active==="keys"){
+   let overview=true;
+   const update=()=>setArt("keys",{key:cab18.key,back:cab18.keyBack,all:overview});
+   update();const keyrow=e("div","cab18-keyrow");
+   for(let i=0;i<5;i++){const b=btn(String(i+1).padStart(2,"0"),()=>{overview=false;cab18.key=i;cab18.keyBack=false;if(!cab18.inspected.includes(i))cab18.inspected.push(i);saveCab18();update();keyrow.querySelectorAll("button").forEach((n,j)=>n.setAttribute("aria-pressed",String(i===j)));setNotice(i===2?"鑰匙齒痕附近有細小的咬痕。":"正在檢視第 "+(i+1)+" 把鑰匙。")});b.setAttribute("aria-label","檢視第 "+(i+1)+" 把鑰匙");b.setAttribute("aria-pressed","false");keyrow.append(b)}
+   options.append(keyrow,btn("翻看選取鑰匙",()=>{overview=false;cab18.keyBack=!cab18.keyBack;if(!cab18.inspected.includes(cab18.key))cab18.inspected.push(cab18.key);saveCab18();update();setNotice(cab18.key===2?"背面也能看見齒痕旁的小牙印。":"已翻轉鑰匙。")}),btn("查看完整鑰匙串",()=>{overview=true;update();keyrow.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed","false"))}));
+   actions.append(btn("試開研究抽屜",()=>{if(overview){setNotice("先選取一把鑰匙，檢視齒痕。");return}if(cab18.key!==2){setNotice("這把鑰匙無法轉動測試鎖。再檢視其他鑰匙。");return}cab18.drawer=true;record("keys","測試抽屜已開啟。牙印位置已記錄；不代表禁書區的正式解鎖方式。");draw();setNotice("測試抽屜已開啟。")},"primary"));
+   if(cab18.drawer)actions.append(add(e("div","cab18-hidden-note"),e("span","cab18-kicker","TEST DRAWER / UNLOCKED"),e("p","","已辨認帶有蜈蚣王牙印的鑰匙。正式文獻內容待作者補充。")));
+   actions.append(e("p","cab18-small","鑰匙造型、牙印所在的編號與測試鎖均為原型設計。"));
+  }else{
+   const update=()=>setArt("rubbing",{open:cab18.unfolded});update();
+   options.append(btn(cab18.unfolded?"將拓本摺回":"展開紅陶拓本",()=>{cab18.unfolded=!cab18.unfolded;saveCab18();draw();if(cab18.unfolded)setNotice("折線與焦痕已露出，可開始比對紋路。")}));
+   if(cab18.unfolded){
+     actions.append(btn("記錄拓本細節",()=>record("rubbing","已記錄：折痕、焦痕與相似的扭曲紋路。"),"primary"),link("#overlay12","前往既有文獻疊合臺","cab18-link"));
+     actions.append(e("p","cab18-small",lab12.done.overlay?"既有疊合試驗已完成。正式古文字對照仍待補充。":"可使用既有疊合機關進行操作測試；尚未加入正式古文字解答。"));
+   }else actions.append(e("p","cab18-small","先展開折疊的紙張。"));
+   actions.append(e("p","cab18-small","拓本圖案為原型示意，非正式古文字設定。"));
+  }
+  updateDrawers();if(cab18.studied.includes(active))head.append(e("span","cab18-researched","已研究"));
+ }
+ add(shell,top,drawers,placeholder,desk);
+ add(sec,shell,e("p","cab18-disclaimer","物品名稱、持有者與描述來自作者提供的設定。外觀、操作與連動屬暫定原型；失聯七十二小時的正式記錄尚未補入。研究狀態保存在本機，不影響原有五種機關的存檔。"));
+ updateDrawers();return sec;
+}
+
+function render(d){const c=d.chars.find(x=>x.id==="cgalenna");if(!c)return;const w=d.worlds.find(x=>x.id===c.worldId);const fields=c.fields||[],field=k=>fields.find(x=>x.label===k)?.value||"";const refs=c.refs||[],items=c.tabs.find(x=>x.type==="gallery")?.items||[],articles=c.tabs.find(x=>x.type==="articles")?.items||[];paths=[...new Set([c.avatar,...refs.map(r=>r.img),...items.map(r=>r.img)].map(safe).filter(Boolean))];const root=document.getElementById("view");stopMotion10();root.replaceChildren();add(root,makeDesk(c,refs),makeCabinet18(),makeMemories(),makeLaboratory12());
 const profile=section("feature","A01","田野之中","THE LONG READ");const story=e("div","story-layout"),body=e("article","story"),columns=e("div","story-columns");field("背景故事").split(/\n\s*\n/).filter(Boolean).forEach(p=>add(columns,e("p","",p)));add(body,e("h3","","出身、旅途與反轉世界"),columns);const box=e("aside","profile-box"),facts=e("dl");fields.filter(f=>!f.long).forEach(f=>fact(facts,f.label,f.value));add(box,e("h3","","人物資料欄"),facts);add(story,body,box);const more=e("div","more-fields");fields.filter(f=>f.long&&!["背景故事","主力隊伍"].includes(f.label)).forEach(f=>add(more,add(e("details"),e("summary","",f.label),e("div","bodytext",f.value))));const marginal=e("div","note-margin");const stamp=e("button","postmark");stamp.type="button";stamp.setAttribute("aria-label","檔案郵戳，點擊檢視背面");add(stamp,e("span","","SINNOH"),e("b","","文獻室"),e("span","","ARCHIVE 001"));stamp.onclick=()=>discover("stamp");add(marginal,note("註解與石板，先核對原件。"),botanical(),stamp);add(root,add(profile,story,more,marginal),makeShelf(c,refs));
 const roster=section("roster","A02","同行的六位夥伴","PARTY ROSTER"),rr=e("div","roster");field("主力隊伍").split(/\n\s*\n/).filter(Boolean).forEach((p,i)=>{const [name,...rest]=p.split("\n");add(rr,add(e("article"),e("span","number",String(i+1).padStart(2,"0")),e("h3","",name.replace(/^[①②③④⑤⑥]\s*/,"")),e("p","",rest.join("\n"))))});add(root,add(roster,rr));
 const plates=e("section","magazine");plates.id="plates";add(plates,add(e("div","mag-kicker mono"),e("span","","ILLUSTRATED SUPPLEMENT / B01"),e("span","","ORIGINAL ARTWORK")),add(e("div","mag-title"),e("h2","","圖像副刊｜角色設定圖"),e("span","","PLATES.")));const spread=e("div","mag-spread");refs.forEach((r,i)=>add(spread,art(r.img,"圖版 "+String(i+1).padStart(2,"0")+(r.caption?"｜"+r.caption:""),"",r.artist)));add(plates,spread,e("div","mag-foot mono",refs.length+" PLATES / CLICK TO VIEW ORIGINAL"));add(root,plates);

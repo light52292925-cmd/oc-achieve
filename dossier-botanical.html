@@ -2008,17 +2008,18 @@ const DIST23_KEY="kombu23-distortion-access-v1",SPEC23_KEY="kombu23-specimen-ins
 const spec23Seen=new Set((()=>{const v=readStore(SPEC23_KEY,[]);return Array.isArray(v)?v.filter(x=>["crystal","compass","keys","rubbing"].includes(x)):[]})());
 function distReady23(){return ["crystal","compass"].every(k=>cab18.studied.includes(k))&&readStore(DIST23_KEY,false)===true}
 function refreshDist23(){
- document.querySelectorAll("[data-dist23-enter]").forEach(b=>{b.disabled=!distReady23();b.textContent=distReady23()?"接觸 #G-001・進入反轉世界":"反轉世界・尚未解封"});
- const n=document.getElementById("dist23-status");if(n)n.textContent=distReady23()?"封存稿已拆閱，樣本可進行異常空間模擬。":"完成寶珠與羅盤研究，並拆閱 #S-09。";
+ document.querySelectorAll("[data-dist23-enter]").forEach(b=>{b.disabled=!distReady23()&&!distPreview23;b.textContent=(distReady23()||distPreview23)?"接觸 #G-001・進入反轉世界":"反轉世界・尚未解封"});
+ const n=document.getElementById("dist23-status");if(n)n.textContent=distPreview23?"開發預覽：不變更收藏及解謎進度。":distReady23()?"封存稿已拆閱，樣本可進行異常空間模擬。":"完成寶珠與羅盤研究，並拆閱 #S-09。";
 }
 let dist23=false;
+let distPreview23=new URLSearchParams(location.search).get("preview")==="distortion";
 function setDist23(on){
- if(on&&!distReady23())return;
+ if(on&&!distReady23()&&!distPreview23)return;
  dist23=!!on;document.documentElement.dataset.distortion=dist23?"on":"off";
  const exit=document.getElementById("dist23-exit");if(exit)exit.hidden=!dist23;
  const p=document.getElementById("dist23-panel");if(p)p.hidden=!dist23;
  const b=document.getElementById("dist23-toggle");if(b)b.setAttribute("aria-pressed",String(dist23));
- if(dist23&&p)p.scrollIntoView({block:"start",behavior:"auto"});
+ if(dist23&&p)p.scrollIntoView({block:"start",behavior:"auto"});if(!dist23&&distPreview23){distPreview23=false;const u=new URL(location.href);u.searchParams.delete("preview");history.replaceState(null,"",u);refreshDist23()}
 }
 function makeDist23(){
  const sec=section("distortion","X23","反轉生態位","DISTORTION / EXPERIMENTAL");
@@ -2084,7 +2085,7 @@ function makeSpecimens23(){
  add(display,stage,controls,counter);add(layout,display,panel);add(sec,sel,layout,e("p","cab18-disclaimer","沿用四件正式收藏物設定及原有暫定 SVG 圖案；放大後可拖曳觀察，不新增未經作者確認的採集資料。檢視紀錄與原研究進度獨立。"));select(current);return sec;
 }
 
-function render(d){const c=d.chars.find(x=>x.id==="cgalenna");if(!c)return;const w=d.worlds.find(x=>x.id===c.worldId);const fields=c.fields||[],field=k=>fields.find(x=>x.label===k)?.value||"";const refs=c.refs||[],items=c.tabs.find(x=>x.type==="gallery")?.items||[],articles=c.tabs.find(x=>x.type==="articles")?.items||[];paths=[...new Set([c.avatar,...refs.map(r=>r.img),...items.map(r=>r.img)].map(safe).filter(Boolean))];const root=document.getElementById("view");stopMotion10();root.replaceChildren();add(root,makeDesk(c,refs),makeCabinet18(),makeS09(),makeDist23(),makeAtlas23(w,c),makeSpecimens23(),makeMemories(),makeLaboratory12());refreshS09();refreshDist23();setDist23(false);
+function render(d){const c=d.chars.find(x=>x.id==="cgalenna");if(!c)return;const w=d.worlds.find(x=>x.id===c.worldId);const fields=c.fields||[],field=k=>fields.find(x=>x.label===k)?.value||"";const refs=c.refs||[],items=c.tabs.find(x=>x.type==="gallery")?.items||[],articles=c.tabs.find(x=>x.type==="articles")?.items||[];paths=[...new Set([c.avatar,...refs.map(r=>r.img),...items.map(r=>r.img)].map(safe).filter(Boolean))];const root=document.getElementById("view");stopMotion10();root.replaceChildren();add(root,makeDesk(c,refs),makeCabinet18(),makeS09(),makeDist23(),makeAtlas23(w,c),makeSpecimens23(),makeMemories(),makeLaboratory12());refreshS09();refreshDist23();if(distPreview23)setDist23(true);else setDist23(false);
 const profile=section("feature","A01","田野之中","THE LONG READ");const story=e("div","story-layout"),body=e("article","story"),columns=e("div","story-columns");field("背景故事").split(/\n\s*\n/).filter(Boolean).forEach(p=>add(columns,e("p","",p)));add(body,e("h3","","出身、旅途與反轉世界"),columns);const box=e("aside","profile-box"),facts=e("dl");fields.filter(f=>!f.long).forEach(f=>fact(facts,f.label,f.value));add(box,e("h3","","人物資料欄"),facts);add(story,body,box);const more=e("div","more-fields");fields.filter(f=>f.long&&!["背景故事","主力隊伍"].includes(f.label)).forEach(f=>add(more,add(e("details"),e("summary","",f.label),e("div","bodytext",f.value))));const marginal=e("div","note-margin");const stamp=e("button","postmark");stamp.type="button";stamp.setAttribute("aria-label","檔案郵戳，點擊檢視背面");add(stamp,e("span","","SINNOH"),e("b","","文獻室"),e("span","","ARCHIVE 001"));stamp.onclick=()=>discover("stamp");add(marginal,note("註解與石板，先核對原件。"),botanical(),stamp);add(root,add(profile,story,more,marginal),makeShelf(c,refs));
 const roster=section("roster","A02","同行的六位夥伴","PARTY ROSTER"),rr=e("div","roster");field("主力隊伍").split(/\n\s*\n/).filter(Boolean).forEach((p,i)=>{const [name,...rest]=p.split("\n");add(rr,add(e("article"),e("span","number",String(i+1).padStart(2,"0")),e("h3","",name.replace(/^[①②③④⑤⑥]\s*/,"")),e("p","",rest.join("\n"))))});add(root,add(roster,rr));
 const plates=e("section","magazine");plates.id="plates";add(plates,add(e("div","mag-kicker mono"),e("span","","ILLUSTRATED SUPPLEMENT / B01"),e("span","","ORIGINAL ARTWORK")),add(e("div","mag-title"),e("h2","","圖像副刊｜角色設定圖"),e("span","","PLATES.")));const spread=e("div","mag-spread");refs.forEach((r,i)=>add(spread,art(r.img,"圖版 "+String(i+1).padStart(2,"0")+(r.caption?"｜"+r.caption:""),"",r.artist)));add(plates,spread,e("div","mag-foot mono",refs.length+" PLATES / CLICK TO VIEW ORIGINAL"));add(root,plates);
